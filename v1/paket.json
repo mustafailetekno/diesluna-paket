@@ -67,6 +67,4082 @@
     "tv.nowTV",
     "fixture.formula1"
   ],
-  "packVersion": 202612130929,
-  "generatedAt": "2026-12-13T09:29:29Z"
+  "news": {
+    "tr": {
+      "rss": [
+        "https://feeds.bbci.co.uk/turkce/rss.xml",
+        "https://rss.dw.com/xml/rss-tur-all",
+        "https://www.ntv.com.tr/turkiye.rss",
+        "https://www.ntv.com.tr/teknoloji.rss",
+        "https://www.ntv.com.tr/saglik.rss",
+        "https://www.trthaber.com/manset_articles.rss",
+        "https://www.trthaber.com/spor_articles.rss",
+        "https://www.trthaber.com/kultur_sanat_articles.rss",
+        "https://www.indyturk.com/rss.xml"
+      ],
+      "domains": [
+        "bbc.com",
+        "dw.com",
+        "trthaber.com",
+        "ntv.com.tr",
+        "indyturk.com",
+        "t24.com.tr",
+        "haberturk.com",
+        "hurriyet.com.tr",
+        "aa.com.tr"
+      ],
+      "agenda": "seçim meclis hükümet diplomasi deprem zirve bütçe",
+      "lowPriority": [
+        "aa.com.tr"
+      ]
+    },
+    "en": {
+      "rss": [
+        "https://feeds.bbci.co.uk/news/rss.xml",
+        "https://feeds.npr.org/1001/rss.xml"
+      ],
+      "domains": [
+        "reuters.com",
+        "apnews.com",
+        "bbc.com",
+        "bbc.co.uk",
+        "npr.org",
+        "theguardian.com",
+        "abc.net.au"
+      ],
+      "agenda": "election government parliament diplomacy earthquake summit budget"
+    },
+    "de": {
+      "rss": [
+        "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml",
+        "https://rss.dw.com/rdf/rss-de-all"
+      ],
+      "domains": [
+        "tagesschau.de",
+        "zdfheute.de",
+        "dw.com",
+        "deutschlandfunk.de",
+        "zeit.de",
+        "spiegel.de"
+      ],
+      "agenda": "wahl bundestag regierung diplomatie erdbeben gipfel haushalt"
+    },
+    "fr": {
+      "rss": [
+        "https://www.france24.com/fr/rss",
+        "https://www.rfi.fr/fr/rss"
+      ],
+      "domains": [
+        "france24.com",
+        "franceinfo.fr",
+        "francetvinfo.fr",
+        "rfi.fr",
+        "lemonde.fr",
+        "radiofrance.fr"
+      ],
+      "agenda": "élection gouvernement parlement diplomatie séisme sommet budget"
+    },
+    "es": {
+      "rss": [
+        "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "https://www.france24.com/es/rss"
+      ],
+      "domains": [
+        "rtve.es",
+        "efe.com",
+        "elpais.com",
+        "bbc.com",
+        "dw.com",
+        "france24.com"
+      ],
+      "agenda": "elección gobierno parlamento diplomacia terremoto cumbre presupuesto"
+    },
+    "it": {
+      "rss": [
+        "https://www.ansa.it/sito/ansait_rss.xml",
+        "https://www.rainews.it/rss/tutti"
+      ],
+      "domains": [
+        "ansa.it",
+        "rainews.it",
+        "ilpost.it",
+        "repubblica.it",
+        "corriere.it",
+        "ilsole24ore.com"
+      ],
+      "agenda": "elezione governo parlamento diplomazia terremoto vertice bilancio"
+    }
+  },
+  "newsTopics": {
+    "technology": [
+      "teknoloji yazılım yapay-zekâ siber",
+      "technology software artificial-intelligence cybersecurity",
+      "technologie software künstliche-intelligenz cybersicherheit",
+      "technologie logiciel intelligence-artificielle cybersécurité",
+      "tecnología software inteligencia-artificial ciberseguridad",
+      "tecnologia software intelligenza-artificiale cybersicurezza"
+    ],
+    "economy": [
+      "ekonomi enflasyon faiz borsa",
+      "economy inflation interest-rate stock-market",
+      "wirtschaft inflation leitzins börse",
+      "économie inflation taux-directeur bourse",
+      "economía inflación tipo-de-interés bolsa",
+      "economia inflazione tassi-di-interesse borsa"
+    ],
+    "science": [
+      "bilim araştırma uzay astronomi nasa",
+      "science research space astronomy nasa",
+      "wissenschaft forschung weltraum astronomie nasa",
+      "science recherche espace astronomie nasa",
+      "ciencia investigación espacio astronomía nasa",
+      "scienza ricerca spazio astronomia nasa"
+    ],
+    "sports": [
+      "spor futbol basketbol maç lig",
+      "sports football basketball match league",
+      "sport fußball basketball spiel bundesliga",
+      "sport football basket-ball match ligue",
+      "deporte fútbol baloncesto partido liga",
+      "sport calcio pallacanestro partita campionato"
+    ],
+    "culture": [
+      "kültür sanat tiyatro sinema sergi",
+      "culture art theatre cinema exhibition",
+      "kultur kunst theater kino ausstellung",
+      "culture art théâtre cinéma exposition",
+      "cultura arte teatro cine exposición",
+      "cultura arte teatro cinema mostra"
+    ],
+    "books": [
+      "kitap roman edebiyat yazar",
+      "book novel literature author",
+      "buch roman literatur autor",
+      "livre roman littérature écrivain",
+      "libro novela literatura escritor",
+      "libro romanzo letteratura scrittore"
+    ],
+    "health": [
+      "sağlık hastane aşı tedavi",
+      "health hospital vaccine treatment",
+      "gesundheit krankenhaus impfung therapie",
+      "santé hôpital vaccin traitement",
+      "salud hospital vacuna tratamiento",
+      "salute ospedale vaccino trattamento"
+    ],
+    "environment": [
+      "iklim çevre kuraklık doğa",
+      "climate environment drought biodiversity",
+      "klima umwelt dürre biodiversität",
+      "climat environnement sécheresse biodiversité",
+      "clima medio-ambiente sequía biodiversidad",
+      "clima ambiente siccità biodiversità"
+    ]
+  },
+  "watch": [
+    {
+      "title": "Eternity",
+      "kind": "movie",
+      "genres": [
+        "romance",
+        "comedy"
+      ],
+      "slug": "eternity",
+      "id": "umc.cmc.4dlymcfscta2oo4u1whkzaqpl",
+      "platform": "appleTV",
+      "year": 2025,
+      "cast": [
+        "Miles Teller",
+        "Elizabeth Olsen",
+        "Callum Turner"
+      ],
+      "directors": [
+        "David Freyne"
+      ],
+      "summary": {
+        "tr": "Ölümden sonra bir yol ayrımına gelen Joan, hayatını paylaştığı eşi ile ilk aşkı arasında seçim yapmak zorunda kalır.",
+        "en": "In the afterlife, Joan must choose between the husband she shared her life with and her first love.",
+        "de": "Im Jenseits muss Joan zwischen ihrem Ehemann und ihrer ersten Liebe wählen.",
+        "fr": "Dans l’au-delà, Joan doit choisir entre le mari avec qui elle a partagé sa vie et son premier amour.",
+        "es": "En el más allá, Joan debe elegir entre el marido con el que compartió su vida y su primer amor.",
+        "it": "Nell’aldilà, Joan deve scegliere tra il marito con cui ha condiviso la vita e il suo primo amore."
+      },
+      "imdbID": "tt24950660"
+    },
+    {
+      "title": "Uçurum",
+      "kind": "movie",
+      "genres": [
+        "action",
+        "thriller"
+      ],
+      "slug": "ucurum",
+      "id": "umc.cmc.26o403koqo2klixc0jtqy6tmc",
+      "platform": "appleTV",
+      "year": 2025,
+      "cast": [
+        "Miles Teller",
+        "Anya Taylor-Joy",
+        "Sigourney Weaver"
+      ],
+      "directors": [
+        "Scott Derrickson"
+      ],
+      "summary": {
+        "tr": "Gizemli bir uçurumun iki yanında nöbet tutan iki ajan, aralarındaki bağı keşfederken vadinin sırrıyla karşılaşır.",
+        "en": "Two agents guarding opposite sides of a mysterious gorge uncover the valley’s secret as they bond.",
+        "de": "Zwei Agenten, die zu beiden Seiten einer rätselhaften Schlucht Wache halten, kommen sich näher und entdecken das Geheimnis des Tals.",
+        "fr": "Deux agents postés de part et d’autre d’un mystérieux gouffre se rapprochent et découvrent le secret de la vallée.",
+        "es": "Dos agentes que vigilan lados opuestos de un misterioso abismo descubren el secreto del valle mientras se acercan.",
+        "it": "Due agenti di guardia ai lati di una misteriosa gola si avvicinano e scoprono il segreto della valle."
+      },
+      "imdbID": "tt13654226"
+    },
+    {
+      "title": "Finch",
+      "kind": "movie",
+      "genres": [
+        "scienceFiction",
+        "drama"
+      ],
+      "slug": "finch",
+      "id": "umc.cmc.47dkj9f2ho3h8dwxixflz65q5",
+      "platform": "appleTV",
+      "year": 2021,
+      "cast": [
+        "Tom Hanks",
+        "Caleb Landry Jones"
+      ],
+      "directors": [
+        "Miguel Sapochnik"
+      ],
+      "summary": {
+        "tr": "Yaşanması güç bir dünyada bir mucit, köpeğine bakacak bir robot yapar ve üçü birlikte güvenli bir yer arar.",
+        "en": "In a harsh world, an inventor builds a robot to look after his dog, and the three search for a safe place.",
+        "de": "In einer rauen Welt baut ein Erfinder einen Roboter für seinen Hund, und zu dritt suchen sie einen sicheren Ort.",
+        "fr": "Dans un monde hostile, un inventeur construit un robot pour veiller sur son chien, et tous trois cherchent un refuge.",
+        "es": "En un mundo hostil, un inventor construye un robot para cuidar de su perro y los tres buscan un lugar seguro.",
+        "it": "In un mondo difficile, un inventore costruisce un robot per badare al suo cane e i tre cercano un posto sicuro."
+      },
+      "imdbID": "tt3420504"
+    },
+    {
+      "title": "Wolfwalkers",
+      "kind": "movie",
+      "genres": [
+        "animation",
+        "adventure"
+      ],
+      "slug": "wolfwalkers",
+      "id": "umc.cmc.amuoq00hqelfi98j0gvg641x",
+      "platform": "appleTV",
+      "year": 2020,
+      "cast": [
+        "Honor Kneafsey",
+        "Eva Whittaker",
+        "Sean Bean"
+      ],
+      "directors": [
+        "Tomm Moore",
+        "Ross Stewart"
+      ],
+      "summary": {
+        "tr": "İrlanda’ya gelen genç bir avcı, ormanda tanıştığı kız sayesinde ailesinin avladığı kurtlara başka bir gözle bakmaya başlar.",
+        "en": "A young hunter in Ireland starts to see wolves differently thanks to a girl he meets in the forest.",
+        "de": "Eine junge Jägerin in Irland sieht Wölfe dank eines Mädchens aus dem Wald mit anderen Augen.",
+        "fr": "Une jeune chasseuse arrivée en Irlande change de regard sur les loups grâce à une fille rencontrée dans la forêt.",
+        "es": "Una joven cazadora en Irlanda empieza a ver a los lobos de otra forma gracias a una niña que conoce en el bosque.",
+        "it": "Una giovane cacciatrice in Irlanda inizia a vedere i lupi in modo diverso grazie a una ragazza incontrata nel bosco."
+      },
+      "imdbID": "tt5198068"
+    },
+    {
+      "title": "Greyhound",
+      "kind": "movie",
+      "genres": [
+        "action",
+        "drama"
+      ],
+      "slug": "greyhound",
+      "id": "umc.cmc.o5z5ztufuu3uv8lx7m0jcega",
+      "platform": "appleTV",
+      "year": 2020,
+      "cast": [
+        "Tom Hanks",
+        "Stephen Graham",
+        "Elisabeth Shue"
+      ],
+      "directors": [
+        "Aaron Schneider"
+      ],
+      "summary": {
+        "tr": "İkinci Dünya Savaşı’nda ilk Atlantik görevine çıkan bir kaptan, konvoyunu denizaltı saldırılarından korumaya çalışır.",
+        "en": "In World War II, a captain on his first Atlantic mission tries to protect his convoy from submarine attacks.",
+        "de": "Im Zweiten Weltkrieg versucht ein Kapitän auf seiner ersten Atlantikmission, seinen Konvoi vor U-Boot-Angriffen zu schützen.",
+        "fr": "Pendant la Seconde Guerre mondiale, un capitaine en première mission dans l’Atlantique tente de protéger son convoi des sous-marins.",
+        "es": "En la Segunda Guerra Mundial, un capitán en su primera misión en el Atlántico intenta proteger su convoy de los submarinos.",
+        "it": "Nella Seconda guerra mondiale, un capitano alla prima missione atlantica cerca di proteggere il convoglio dai sottomarini."
+      },
+      "imdbID": "tt6048922"
+    },
+    {
+      "title": "Ted Lasso",
+      "kind": "show",
+      "genres": [
+        "comedy"
+      ],
+      "slug": "ted-lasso",
+      "id": "umc.cmc.vtoh0mn0xn7t3c643xqonfzy",
+      "platform": "appleTV",
+      "year": 2020,
+      "cast": [
+        "Jason Sudeikis",
+        "Hannah Waddingham",
+        "Juno Temple"
+      ],
+      "summary": {
+        "tr": "Bir Amerikan futbolu antrenörü, deneyimsiz olduğu İngiliz futboluna iyimserliğiyle adım atar ve takımın güvenini kazanmaya çalışır.",
+        "en": "An American football coach brings his optimism to English soccer, a game he knows nothing about, and tries to win the team’s trust.",
+        "de": "Ein American-Football-Trainer wagt sich mit Optimismus an den englischen Fußball und versucht, das Vertrauen des Teams zu gewinnen.",
+        "fr": "Un entraîneur de football américain se lance avec optimisme dans le football anglais et tente de gagner la confiance de l’équipe.",
+        "es": "Un entrenador de fútbol americano llega con su optimismo al fútbol inglés y trata de ganarse la confianza del equipo.",
+        "it": "Un allenatore di football americano porta il suo ottimismo nel calcio inglese e cerca di conquistare la fiducia della squadra."
+      },
+      "imdbID": "tt10986410"
+    },
+    {
+      "title": "Silo",
+      "kind": "show",
+      "genres": [
+        "scienceFiction",
+        "adventure"
+      ],
+      "slug": "silo",
+      "id": "umc.cmc.3yksgc857px0k0rqe5zd4jice",
+      "platform": "appleTV",
+      "year": 2023,
+      "cast": [
+        "Rebecca Ferguson",
+        "Common",
+        "Ashley Zukerman"
+      ],
+      "summary": {
+        "tr": "Yeraltındaki dev bir siloda yaşayan bir mühendis, bir ölümün ardından toplumun geçmişini ve dış dünyanın gerçeğini araştırır.",
+        "en": "An engineer living in a giant underground silo investigates her community’s past and the truth about the outside after a death.",
+        "de": "Eine Ingenieurin in einem riesigen unterirdischen Silo erforscht nach einem Todesfall die Vergangenheit ihrer Gemeinschaft und die Wahrheit über die Außenwelt.",
+        "fr": "Une ingénieure vivant dans un immense silo souterrain enquête, après un décès, sur le passé de sa communauté et la vérité sur l’extérieur.",
+        "es": "Una ingeniera que vive en un gigantesco silo subterráneo investiga, tras una muerte, el pasado de su comunidad y la verdad del exterior.",
+        "it": "Un’ingegnera che vive in un enorme silo sotterraneo indaga, dopo una morte, sul passato della comunità e sulla verità del mondo esterno."
+      },
+      "imdbID": "tt14688458"
+    },
+    {
+      "title": "Slow Horses",
+      "kind": "show",
+      "genres": [
+        "thriller",
+        "drama"
+      ],
+      "slug": "slow-horses",
+      "id": "umc.cmc.2szz3fdt71tl1ulnbp8utgq5o",
+      "platform": "appleTV",
+      "year": 2022,
+      "cast": [
+        "Gary Oldman",
+        "Jack Lowden",
+        "Kristin Scott Thomas"
+      ],
+      "summary": {
+        "tr": "Gözden düşmüş MI5 ajanları, huysuz yöneticileri Jackson Lamb’in önderliğinde kendilerini tehlikeli bir casusluk vakasında bulur.",
+        "en": "Disgraced MI5 agents, led by their grumpy boss Jackson Lamb, find themselves in a dangerous spy case.",
+        "de": "In Ungnade gefallene MI5-Agenten geraten unter ihrem mürrischen Chef Jackson Lamb in einen gefährlichen Spionagefall.",
+        "fr": "Des agents du MI5 en disgrâce, menés par leur chef grincheux Jackson Lamb, se retrouvent dans une dangereuse affaire d’espionnage.",
+        "es": "Agentes del MI5 caídos en desgracia, liderados por su gruñón jefe Jackson Lamb, se ven envueltos en un peligroso caso de espionaje.",
+        "it": "Agenti dell’MI5 caduti in disgrazia, guidati dal burbero Jackson Lamb, si ritrovano in un pericoloso caso di spionaggio."
+      },
+      "imdbID": "tt5875444"
+    },
+    {
+      "title": "Severance",
+      "kind": "show",
+      "genres": [
+        "thriller",
+        "mystery"
+      ],
+      "slug": "severance",
+      "id": "umc.cmc.1srk2goyh2q2zdxcx605w8vtx",
+      "platform": "appleTV",
+      "year": 2022,
+      "cast": [
+        "Adam Scott",
+        "Britt Lower",
+        "Patricia Arquette"
+      ],
+      "summary": {
+        "tr": "İş ve özel hayat anıları ayrılan bir çalışan, iş arkadaşlarıyla birlikte şirketinin sakladığı gerçekleri araştırmaya başlar.",
+        "en": "An employee whose work and personal memories have been split begins uncovering his company’s secrets with his coworkers.",
+        "de": "Ein Angestellter, dessen Arbeits- und Privaterinnerungen getrennt wurden, deckt mit Kollegen die Geheimnisse seiner Firma auf.",
+        "fr": "Un employé dont les souvenirs professionnels et personnels ont été séparés enquête avec ses collègues sur les secrets de son entreprise.",
+        "es": "Un empleado con los recuerdos del trabajo y de la vida personal separados empieza a investigar con sus compañeros los secretos de su empresa.",
+        "it": "Un dipendente con i ricordi di lavoro e vita privata separati inizia a indagare con i colleghi sui segreti della sua azienda."
+      },
+      "imdbID": "tt11280740"
+    },
+    {
+      "title": "Kağıttan Hayatlar",
+      "kind": "movie",
+      "genres": [
+        "drama"
+      ],
+      "slug": "kagittan-hayatlar",
+      "id": "netflix-81334946",
+      "platform": "netflix",
+      "url": "https://www.netflix.com/tr/title/81334946",
+      "year": 2021,
+      "cast": [
+        "Çağatay Ulusoy",
+        "Emir Ali Doğrul",
+        "Ersin Arıcı"
+      ],
+      "directors": [
+        "Can Ulkay"
+      ],
+      "summary": {
+        "tr": "İstanbul’da geçimini kâğıt toplayarak sağlayan Mehmet, karşılaştığı bir çocuğa yardım eder.",
+        "en": "Mehmet, who makes a living collecting paper in Istanbul, helps a child he meets.",
+        "de": "Mehmet, der in Istanbul vom Papiersammeln lebt, hilft einem Kind, dem er begegnet.",
+        "fr": "Mehmet, qui gagne sa vie en ramassant du papier à Istanbul, aide un enfant qu’il rencontre.",
+        "es": "Mehmet, que se gana la vida recogiendo papel en Estambul, ayuda a un niño que encuentra.",
+        "it": "Mehmet, che vive raccogliendo carta a Istanbul, aiuta un bambino che incontra."
+      },
+      "imdbID": "tt13045890"
+    },
+    {
+      "title": "Bir Başkadır",
+      "kind": "show",
+      "genres": [
+        "drama"
+      ],
+      "slug": "bir-baskadir",
+      "id": "netflix-81106900",
+      "platform": "netflix",
+      "url": "https://www.netflix.com/tr/title/81106900",
+      "year": 2020,
+      "cast": [
+        "Öykü Karayel",
+        "Defne Kayalar",
+        "Fatih Artman"
+      ],
+      "directors": [
+        "Berkun Oya"
+      ],
+      "summary": {
+        "tr": "İstanbul’da farklı çevrelerden gelen insanların hayatı kesişir.",
+        "en": "In Istanbul, the lives of people from different walks of life cross.",
+        "de": "In Istanbul kreuzen sich die Leben von Menschen aus verschiedenen Milieus.",
+        "fr": "À Istanbul, les vies de personnes de milieux différents se croisent.",
+        "es": "En Estambul se cruzan las vidas de personas de distintos ambientes.",
+        "it": "A Istanbul si incrociano le vite di persone di ambienti diversi."
+      },
+      "imdbID": "tt11301642"
+    },
+    {
+      "title": "Andor",
+      "kind": "show",
+      "genres": [
+        "action",
+        "adventure",
+        "scienceFiction"
+      ],
+      "slug": "andor",
+      "id": "disney-andor",
+      "platform": "disney",
+      "url": "https://www.disneyplus.com/tr-tr/browse/entity-faba988a-a9f5-45f2-a074-0775a7d6f67a",
+      "year": 2022,
+      "cast": [
+        "Diego Luna"
+      ],
+      "summary": {
+        "tr": "Cassian Andor, Galaktik İmparatorluğa karşı başkaldırının parçası olur.",
+        "en": "Cassian Andor becomes part of the rebellion against the Galactic Empire.",
+        "de": "Cassian Andor wird Teil der Rebellion gegen das Galaktische Imperium.",
+        "fr": "Cassian Andor rejoint la rébellion contre l’Empire galactique.",
+        "es": "Cassian Andor se une a la rebelión contra el Imperio Galáctico.",
+        "it": "Cassian Andor entra a far parte della ribellione contro l’Impero Galattico."
+      },
+      "imdbID": "tt9253284"
+    },
+    {
+      "title": "The Last of Us",
+      "kind": "show",
+      "genres": [
+        "drama",
+        "thriller"
+      ],
+      "slug": "the-last-of-us",
+      "id": "hbo-the-last-of-us",
+      "platform": "hbo",
+      "url": "https://www.hbomax.com/tr/tr/show/93ba22b1-833e-47ba-ae94-8ee7b9eefa9a",
+      "year": 2023,
+      "cast": [
+        "Pedro Pascal",
+        "Bella Ramsey"
+      ],
+      "summary": {
+        "tr": "Bir salgının ardından Joel ve Ellie, hayatta kalmak için birlikte yola çıkar.",
+        "en": "After a pandemic, Joel and Ellie set out together to survive.",
+        "de": "Nach einer Pandemie machen sich Joel und Ellie gemeinsam auf, um zu überleben.",
+        "fr": "Après une pandémie, Joel et Ellie partent ensemble pour survivre.",
+        "es": "Tras una pandemia, Joel y Ellie emprenden juntos un viaje para sobrevivir.",
+        "it": "Dopo una pandemia, Joel ed Ellie partono insieme per sopravvivere."
+      },
+      "imdbID": "tt3581920"
+    },
+    {
+      "title": "House of the Dragon",
+      "kind": "show",
+      "genres": [
+        "fantasy",
+        "drama"
+      ],
+      "slug": "house-of-the-dragon",
+      "id": "hbo-house-of-the-dragon",
+      "platform": "hbo",
+      "url": "https://www.hbomax.com/tr/tr/show/c68e69d7-9317-428a-a615-cdf8fe5a2e06",
+      "year": 2022,
+      "cast": [
+        "Matt Smith",
+        "Emma D’Arcy",
+        "Olivia Cooke"
+      ],
+      "summary": {
+        "tr": "Targaryen hanedanında tahtın varisi üzerine çıkan anlaşmazlık iç savaşa dönüşür.",
+        "en": "A dispute over the heir to the throne of House Targaryen turns into civil war.",
+        "de": "Ein Streit um den Thronerben des Hauses Targaryen mündet in einen Bürgerkrieg.",
+        "fr": "Une querelle sur l’héritier du trône de la maison Targaryen dégénère en guerre civile.",
+        "es": "Una disputa por el heredero al trono de la casa Targaryen desemboca en una guerra civil.",
+        "it": "Una disputa sull’erede al trono di casa Targaryen sfocia in guerra civile."
+      },
+      "imdbID": "tt11198330"
+    },
+    {
+      "title": "Yüzüklerin Efendisi: Güç Yüzükleri",
+      "kind": "show",
+      "genres": [
+        "fantasy",
+        "adventure"
+      ],
+      "slug": "rings-of-power",
+      "id": "prime-rings-of-power",
+      "platform": "prime",
+      "url": "https://www.primevideo.com/-/tr/detail/0TUVXIO58IUNEPNBF8363Z7YGL",
+      "year": 2022,
+      "cast": [
+        "Morfydd Clark",
+        "Charlie Vickers"
+      ],
+      "summary": {
+        "tr": "Orta Dünya’nın İkinci Çağı’nda yeni ittifaklar kurulurken karanlık bir güç yeniden yükselir.",
+        "en": "In Middle-earth’s Second Age, as new alliances form, a dark power rises again.",
+        "de": "Im Zweiten Zeitalter Mittelerdes entstehen neue Bündnisse, während eine dunkle Macht wieder aufsteigt.",
+        "fr": "Au Deuxième Âge de la Terre du Milieu, de nouvelles alliances se forment alors qu’une puissance obscure renaît.",
+        "es": "En la Segunda Edad de la Tierra Media se forjan nuevas alianzas mientras un poder oscuro resurge.",
+        "it": "Nella Seconda Era della Terra di Mezzo nascono nuove alleanze mentre un potere oscuro risorge."
+      },
+      "imdbID": "tt7631058"
+    },
+    {
+      "title": "A Knight of the Seven Kingdoms",
+      "kind": "show",
+      "genres": [
+        "fantasy",
+        "drama",
+        "adventure"
+      ],
+      "slug": "knight-of-the-seven-kingdoms",
+      "id": "hbo-knight-of-the-seven-kingdoms",
+      "platform": "hbo",
+      "url": "https://www.hbomax.com/tr/tr/show/3507a932-eace-46ea-bfe1-638ae819fa12",
+      "year": 2026,
+      "cast": [
+        "Peter Claffey",
+        "Dexter Sol Ansell"
+      ],
+      "summary": {
+        "tr": "Genç bir şövalye ve yaveri Westeros’ta bir turnuvaya doğru yola çıkar.",
+        "en": "A young knight and his squire set off for a tournament in Westeros.",
+        "de": "Ein junger Ritter und sein Knappe brechen zu einem Turnier in Westeros auf.",
+        "fr": "Un jeune chevalier et son écuyer partent pour un tournoi à Westeros.",
+        "es": "Un joven caballero y su escudero parten hacia un torneo en Poniente.",
+        "it": "Un giovane cavaliere e il suo scudiero partono per un torneo a Westeros."
+      },
+      "imdbID": "tt27497448"
+    }
+  ],
+  "food": [
+    {
+      "id": "menemen",
+      "name": {
+        "tr": "Menemen",
+        "en": "Menemen",
+        "de": "Menemen",
+        "fr": "Menemen",
+        "es": "Menemen",
+        "it": "Menemen"
+      },
+      "summary": {
+        "tr": "Domates, biber ve yumurtanın tavada buluştuğu klasik.",
+        "en": "A classic of tomatoes, peppers and eggs in one pan.",
+        "de": "Klassiker aus Tomaten, Paprika und Eiern in der Pfanne.",
+        "fr": "Un classique de tomates, poivrons et œufs à la poêle.",
+        "es": "Clásico de tomate, pimiento y huevo en sartén.",
+        "it": "Classico di pomodori, peperoni e uova in padella."
+      },
+      "meals": [
+        "breakfast"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "budget"
+      ],
+      "minutes": 15,
+      "difficulty": 1,
+      "kcal": 280,
+      "place": "kahvaltı salonu",
+      "ingredients": [
+        "3 yumurta",
+        "2 domates",
+        "2 sivri biber",
+        "1 yemek kaşığı tereyağı",
+        "Tuz, pul biber"
+      ],
+      "steps": [
+        "Biberleri tereyağında yumuşayana kadar sotele.",
+        "Rendelenmiş domatesi ekleyip suyunu çekene kadar pişir.",
+        "Yumurtaları kır, hafifçe karıştırarak kıvam alana dek pişir.",
+        "Tuz ve pul biberle servis et."
+      ]
+    },
+    {
+      "id": "sucuklu-yumurta",
+      "name": {
+        "tr": "Sucuklu Yumurta",
+        "en": "Eggs with Sucuk",
+        "de": "Eier mit Sucuk",
+        "fr": "Œufs au sucuk",
+        "es": "Huevos con sucuk",
+        "it": "Uova con sucuk"
+      },
+      "summary": {
+        "tr": "Tavada çıtır sucuk ve göz yumurta.",
+        "en": "Crispy Turkish sausage with fried eggs.",
+        "de": "Knusprige türkische Wurst mit Spiegeleiern.",
+        "fr": "Saucisse turque croustillante et œufs au plat.",
+        "es": "Salchicha turca crujiente con huevos fritos.",
+        "it": "Salsiccia turca croccante con uova all’occhio."
+      },
+      "meals": [
+        "breakfast"
+      ],
+      "tags": [
+        "quick"
+      ],
+      "minutes": 10,
+      "difficulty": 1,
+      "kcal": 420,
+      "place": "kahvaltı salonu",
+      "ingredients": [
+        "2 yumurta",
+        "8 dilim sucuk",
+        "1 tatlı kaşığı tereyağı"
+      ],
+      "steps": [
+        "Sucukları tavada iki yüzü kızarana dek çevir.",
+        "Yumurtaları üzerine kır, akı pişene kadar kapakla bekle.",
+        "Sıcak servis et."
+      ]
+    },
+    {
+      "id": "cilbir",
+      "name": {
+        "tr": "Çılbır",
+        "en": "Çılbır (Poached Eggs on Yogurt)",
+        "de": "Çılbır (Pochierte Eier auf Joghurt)",
+        "fr": "Çılbır (œufs pochés au yaourt)",
+        "es": "Çılbır (huevos escalfados con yogur)",
+        "it": "Çılbır (uova in camicia su yogurt)"
+      },
+      "summary": {
+        "tr": "Sarımsaklı yoğurt üstünde haşlanmış yumurta, kızgın tereyağı.",
+        "en": "Poached eggs on garlic yogurt with sizzling butter.",
+        "de": "Pochierte Eier auf Knoblauchjoghurt mit brauner Butter.",
+        "fr": "Œufs pochés sur yaourt à l’ail et beurre grésillant.",
+        "es": "Huevos escalfados sobre yogur con ajo y mantequilla.",
+        "it": "Uova in camicia su yogurt all’aglio e burro fuso."
+      },
+      "meals": [
+        "breakfast"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick"
+      ],
+      "minutes": 15,
+      "difficulty": 2,
+      "kcal": 330,
+      "place": "restoran",
+      "ingredients": [
+        "2 yumurta",
+        "1 su bardağı yoğurt",
+        "1 diş sarımsak",
+        "1 yemek kaşığı tereyağı",
+        "Pul biber",
+        "1 yemek kaşığı sirke"
+      ],
+      "steps": [
+        "Yoğurdu ezilmiş sarımsakla karıştırıp tabağa yay.",
+        "Sirkeli kaynar suda yumurtaları 3 dakika poşe et.",
+        "Yumurtaları yoğurdun üstüne al.",
+        "Pul biberli tereyağını kızdırıp gezdir."
+      ]
+    },
+    {
+      "id": "pankek",
+      "name": {
+        "tr": "Pankek",
+        "en": "Pancakes",
+        "de": "Pfannkuchen",
+        "fr": "Pancakes",
+        "es": "Tortitas",
+        "it": "Pancake"
+      },
+      "summary": {
+        "tr": "Yumuşacık, bal ya da meyveyle tatlı kahvaltı.",
+        "en": "Fluffy sweet breakfast with honey or fruit.",
+        "de": "Fluffiges süßes Frühstück mit Honig oder Obst.",
+        "fr": "Petit-déjeuner moelleux au miel ou aux fruits.",
+        "es": "Desayuno esponjoso con miel o fruta.",
+        "it": "Colazione soffice con miele o frutta."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "kids",
+        "sweet"
+      ],
+      "minutes": 25,
+      "difficulty": 1,
+      "kcal": 350,
+      "place": "restoran",
+      "ingredients": [
+        "1 su bardağı un",
+        "1 su bardağı süt",
+        "1 yumurta",
+        "1 yemek kaşığı şeker",
+        "1 tatlı kaşığı kabartma tozu",
+        "Bir tutam tuz"
+      ],
+      "steps": [
+        "Tüm malzemeyi pürüzsüz olana dek çırp.",
+        "Yağsız tavaya bir kepçe dök.",
+        "Yüzeyi kabarcıklanınca çevir, diğer yüzünü de pişir.",
+        "Bal veya meyveyle servis et."
+      ]
+    },
+    {
+      "id": "yulaf-lapasi",
+      "name": {
+        "tr": "Yulaf Lapası",
+        "en": "Porridge",
+        "de": "Haferbrei",
+        "fr": "Porridge",
+        "es": "Gachas de avena",
+        "it": "Porridge"
+      },
+      "summary": {
+        "tr": "Sütle pişen yulaf, üstüne meyve ve ceviz.",
+        "en": "Oats cooked in milk with fruit and walnuts.",
+        "de": "In Milch gekochter Hafer mit Obst und Walnüssen.",
+        "fr": "Avoine cuite au lait, fruits et noix.",
+        "es": "Avena con leche, fruta y nueces.",
+        "it": "Avena cotta nel latte con frutta e noci."
+      },
+      "meals": [
+        "breakfast"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "quick",
+        "budget"
+      ],
+      "minutes": 10,
+      "difficulty": 1,
+      "kcal": 300,
+      "place": "restoran",
+      "ingredients": [
+        "1/2 su bardağı yulaf",
+        "1 su bardağı süt",
+        "1 muz",
+        "Birkaç ceviz",
+        "Tarçın"
+      ],
+      "steps": [
+        "Yulafı sütle kısık ateşte koyulaşana dek karıştırarak pişir.",
+        "Kâseye al, dilimlenmiş muz ve ceviz ekle.",
+        "Tarçın serp."
+      ]
+    },
+    {
+      "id": "avokadolu-tost",
+      "name": {
+        "tr": "Avokadolu Tost",
+        "en": "Avocado Toast",
+        "de": "Avocado-Toast",
+        "fr": "Toast à l’avocat",
+        "es": "Tostada de aguacate",
+        "it": "Toast all’avocado"
+      },
+      "summary": {
+        "tr": "Kızarmış ekmekte ezilmiş avokado ve yumurta.",
+        "en": "Smashed avocado and egg on toast.",
+        "de": "Zerdrückte Avocado und Ei auf Toast.",
+        "fr": "Avocat écrasé et œuf sur pain grillé.",
+        "es": "Aguacate machacado y huevo sobre pan tostado.",
+        "it": "Avocado schiacciato e uovo su pane tostato."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick"
+      ],
+      "minutes": 10,
+      "difficulty": 1,
+      "kcal": 340,
+      "place": "restoran",
+      "ingredients": [
+        "2 dilim tam buğday ekmeği",
+        "1 avokado",
+        "1 yumurta",
+        "Limon, tuz, pul biber"
+      ],
+      "steps": [
+        "Ekmekleri kızart.",
+        "Avokadoyu limon ve tuzla ez.",
+        "Ekmeklere sür, üzerine haşlanmış ya da sahanda yumurta koy.",
+        "Pul biber serp."
+      ]
+    },
+    {
+      "id": "kasarli-tost",
+      "name": {
+        "tr": "Kaşarlı Tost",
+        "en": "Cheese Toastie",
+        "de": "Käsetoast",
+        "fr": "Croque au fromage",
+        "es": "Sándwich de queso",
+        "it": "Toast al formaggio"
+      },
+      "summary": {
+        "tr": "Hızlı ve doyurucu klasik tost.",
+        "en": "A quick, filling classic toastie.",
+        "de": "Schneller, sättigender Klassiker.",
+        "fr": "Un classique rapide et rassasiant.",
+        "es": "Clásico rápido y saciante.",
+        "it": "Classico veloce e sostanzioso."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "budget",
+        "kids"
+      ],
+      "minutes": 8,
+      "difficulty": 1,
+      "kcal": 380,
+      "place": "tost",
+      "ingredients": [
+        "2 dilim ekmek",
+        "3 dilim kaşar peyniri",
+        "Tereyağı"
+      ],
+      "steps": [
+        "Ekmeklerin arasına kaşarı koy.",
+        "Dış yüzlere ince tereyağı sür.",
+        "Tost makinesinde ya da tavada iki yüzünü kızart."
+      ]
+    },
+    {
+      "id": "pisi",
+      "name": {
+        "tr": "Pişi",
+        "en": "Pişi (Fried Dough)",
+        "de": "Pişi (Frittierter Teig)",
+        "fr": "Pişi (pâte frite)",
+        "es": "Pişi (masa frita)",
+        "it": "Pişi (pasta fritta)"
+      },
+      "summary": {
+        "tr": "Kızartılmış yumuşak hamur, peynirle harika.",
+        "en": "Soft fried dough, great with cheese.",
+        "de": "Weicher frittierter Teig, toll mit Käse.",
+        "fr": "Pâte frite moelleuse, parfaite avec du fromage.",
+        "es": "Masa frita tierna, ideal con queso.",
+        "it": "Pasta fritta morbida, ottima col formaggio."
+      },
+      "meals": [
+        "breakfast"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "pastry"
+      ],
+      "minutes": 60,
+      "difficulty": 2,
+      "kcal": 320,
+      "place": "restoran",
+      "ingredients": [
+        "2 su bardağı un",
+        "1 su bardağı ılık su",
+        "1 tatlı kaşığı instant maya",
+        "1 tatlı kaşığı tuz",
+        "Kızartma yağı"
+      ],
+      "steps": [
+        "Un, maya, tuz ve suyu yumuşak bir hamur olana dek yoğur.",
+        "Üzerini örtüp 40 dakika mayalandır.",
+        "Ceviz büyüklüğünde parçalar koparıp elinle aç.",
+        "Kızgın yağda iki yüzünü kızart."
+      ]
+    },
+    {
+      "id": "gozleme",
+      "name": {
+        "tr": "Patatesli Gözleme",
+        "en": "Potato Gözleme",
+        "de": "Gözleme mit Kartoffeln",
+        "fr": "Gözleme aux pommes de terre",
+        "es": "Gözleme de patata",
+        "it": "Gözleme alle patate"
+      },
+      "summary": {
+        "tr": "İnce yufkada baharatlı patates.",
+        "en": "Spiced potato in thin flatbread.",
+        "de": "Gewürzte Kartoffeln in dünnem Fladen.",
+        "fr": "Pommes de terre épicées dans une fine galette.",
+        "es": "Patata especiada en masa fina.",
+        "it": "Patate speziate in una sfoglia sottile."
+      },
+      "meals": [
+        "breakfast",
+        "lunch"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "pastry"
+      ],
+      "minutes": 40,
+      "difficulty": 2,
+      "kcal": 420,
+      "place": "gözleme",
+      "ingredients": [
+        "2 yaprak yufka",
+        "2 haşlanmış patates",
+        "1 soğan",
+        "Tuz, pul biber, kimyon",
+        "Tereyağı"
+      ],
+      "steps": [
+        "Patatesi ez, kavrulmuş soğan ve baharatla karıştır.",
+        "Yufkayı ikiye katla, iç harcı yay ve kapat.",
+        "Sacda ya da tavada iki yüzünü tereyağıyla kızart."
+      ]
+    },
+    {
+      "id": "peynirli-omlet",
+      "name": {
+        "tr": "Peynirli Omlet",
+        "en": "Cheese Omelette",
+        "de": "Käse-Omelett",
+        "fr": "Omelette au fromage",
+        "es": "Tortilla de queso",
+        "it": "Omelette al formaggio"
+      },
+      "summary": {
+        "tr": "Beyaz peynir ve maydanozlu yumuşak omlet.",
+        "en": "Soft omelette with white cheese and parsley.",
+        "de": "Weiches Omelett mit Schafskäse und Petersilie.",
+        "fr": "Omelette moelleuse, fromage blanc et persil.",
+        "es": "Tortilla suave con queso blanco y perejil.",
+        "it": "Omelette morbida con formaggio bianco e prezzemolo."
+      },
+      "meals": [
+        "breakfast",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "quick",
+        "budget"
+      ],
+      "minutes": 10,
+      "difficulty": 1,
+      "kcal": 290,
+      "place": "restoran",
+      "ingredients": [
+        "3 yumurta",
+        "50 g beyaz peynir",
+        "Yarım demet maydanoz",
+        "1 tatlı kaşığı tereyağı"
+      ],
+      "steps": [
+        "Yumurtaları çırp, ufalanmış peynir ve kıyılmış maydanozu ekle.",
+        "Tereyağlı tavaya dök, kısık ateşte pişir.",
+        "İkiye katlayıp servis et."
+      ]
+    },
+    {
+      "id": "simit-kahvalti",
+      "name": {
+        "tr": "Simit ve Peynir Tabağı",
+        "en": "Simit and Cheese Plate",
+        "de": "Simit mit Käseplatte",
+        "fr": "Simit et assiette de fromages",
+        "es": "Simit con plato de queso",
+        "it": "Simit con piatto di formaggi"
+      },
+      "summary": {
+        "tr": "Simit, peynir, zeytin, domates ve salatalık.",
+        "en": "Simit, cheese, olives, tomato and cucumber.",
+        "de": "Simit, Käse, Oliven, Tomate und Gurke.",
+        "fr": "Simit, fromage, olives, tomate et concombre.",
+        "es": "Simit, queso, aceitunas, tomate y pepino.",
+        "it": "Simit, formaggio, olive, pomodoro e cetriolo."
+      },
+      "meals": [
+        "breakfast"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "budget"
+      ],
+      "minutes": 5,
+      "difficulty": 1,
+      "kcal": 450,
+      "place": "fırın",
+      "ingredients": [
+        "1 simit",
+        "Beyaz peynir",
+        "Zeytin",
+        "Domates, salatalık"
+      ],
+      "steps": [
+        "Simidi isteğe göre ısıt.",
+        "Peynir, zeytin, domates ve salatalığı tabağa diz."
+      ]
+    },
+    {
+      "id": "mercimek-corbasi",
+      "name": {
+        "tr": "Mercimek Çorbası",
+        "en": "Red Lentil Soup",
+        "de": "Rote Linsensuppe",
+        "fr": "Soupe de lentilles corail",
+        "es": "Sopa de lentejas rojas",
+        "it": "Zuppa di lenticchie rosse"
+      },
+      "summary": {
+        "tr": "Kırmızı mercimekle kadifemsi klasik çorba.",
+        "en": "Velvety classic soup of red lentils.",
+        "de": "Samtige klassische Suppe aus roten Linsen.",
+        "fr": "Soupe veloutée classique aux lentilles corail.",
+        "es": "Sopa clásica y suave de lentejas rojas.",
+        "it": "Zuppa classica e vellutata di lenticchie rosse."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "kids",
+        "soup"
+      ],
+      "minutes": 35,
+      "difficulty": 1,
+      "kcal": 220,
+      "place": "çorba",
+      "ingredients": [
+        "1 su bardağı kırmızı mercimek",
+        "1 soğan",
+        "1 havuç",
+        "1 patates",
+        "1 yemek kaşığı salça",
+        "6 su bardağı su",
+        "Tuz, kimyon, limon"
+      ],
+      "steps": [
+        "Soğanı yağda kavur, salçayı ekle.",
+        "Doğranmış havuç, patates ve yıkanmış mercimeği ekle.",
+        "Suyu ilave edip sebzeler yumuşayana dek pişir.",
+        "Blenderdan geçir, tuz ve kimyonla tatlandır. Limonla servis et."
+      ]
+    },
+    {
+      "id": "ezogelin",
+      "name": {
+        "tr": "Ezogelin Çorbası",
+        "en": "Ezogelin Soup",
+        "de": "Ezogelin-Suppe",
+        "fr": "Soupe Ezogelin",
+        "es": "Sopa Ezogelin",
+        "it": "Zuppa Ezogelin"
+      },
+      "summary": {
+        "tr": "Bulgur ve mercimekli, naneli Anadolu çorbası.",
+        "en": "Anatolian soup with bulgur, lentils and mint.",
+        "de": "Anatolische Suppe mit Bulgur, Linsen und Minze.",
+        "fr": "Soupe anatolienne au boulgour, lentilles et menthe.",
+        "es": "Sopa de Anatolia con bulgur, lentejas y menta.",
+        "it": "Zuppa anatolica con bulgur, lenticchie e menta."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "soup"
+      ],
+      "minutes": 40,
+      "difficulty": 1,
+      "kcal": 240,
+      "place": "çorba",
+      "ingredients": [
+        "1 su bardağı kırmızı mercimek",
+        "2 yemek kaşığı pirinç",
+        "2 yemek kaşığı bulgur",
+        "1 soğan",
+        "1 yemek kaşığı salça",
+        "Nane, pul biber"
+      ],
+      "steps": [
+        "Soğanı kavurup salçayı ekle.",
+        "Mercimek, pirinç ve bulguru ekleyip 7 su bardağı su ile pişir.",
+        "Pişince naneli tereyağı gezdir."
+      ]
+    },
+    {
+      "id": "tavuk-suyu-corba",
+      "name": {
+        "tr": "Tavuk Suyu Çorba",
+        "en": "Chicken Noodle Soup",
+        "de": "Hühnersuppe mit Nudeln",
+        "fr": "Soupe de poulet aux vermicelles",
+        "es": "Sopa de pollo con fideos",
+        "it": "Brodo di pollo con pastina"
+      },
+      "summary": {
+        "tr": "Şehriyeli, limonlu hafif çorba.",
+        "en": "Light soup with orzo and lemon.",
+        "de": "Leichte Suppe mit Nudeln und Zitrone.",
+        "fr": "Soupe légère aux vermicelles et citron.",
+        "es": "Sopa ligera con fideos y limón.",
+        "it": "Zuppa leggera con pastina e limone."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "light",
+        "kids",
+        "soup"
+      ],
+      "minutes": 40,
+      "difficulty": 1,
+      "kcal": 200,
+      "place": "çorba",
+      "ingredients": [
+        "1 tavuk göğsü",
+        "1/2 su bardağı arpa şehriye",
+        "1 havuç",
+        "Limon, tuz, karabiber"
+      ],
+      "steps": [
+        "Tavuğu 6 su bardağı suda haşla, didikle.",
+        "Suya rendelenmiş havuç ve şehriyeyi ekle.",
+        "Şehriye yumuşayınca tavuğu geri koy, limonla servis et."
+      ]
+    },
+    {
+      "id": "domates-corbasi",
+      "name": {
+        "tr": "Domates Çorbası",
+        "en": "Tomato Soup",
+        "de": "Tomatensuppe",
+        "fr": "Soupe de tomates",
+        "es": "Sopa de tomate",
+        "it": "Zuppa di pomodoro"
+      },
+      "summary": {
+        "tr": "Rendelenmiş kaşarla sıcacık domates çorbası.",
+        "en": "Warm tomato soup topped with grated cheese.",
+        "de": "Heiße Tomatensuppe mit geriebenem Käse.",
+        "fr": "Soupe de tomates chaude au fromage râpé.",
+        "es": "Sopa de tomate caliente con queso rallado.",
+        "it": "Zuppa di pomodoro calda con formaggio grattugiato."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "budget",
+        "soup"
+      ],
+      "minutes": 25,
+      "difficulty": 1,
+      "kcal": 190,
+      "place": "çorba",
+      "ingredients": [
+        "4 domates",
+        "2 yemek kaşığı un",
+        "1 yemek kaşığı tereyağı",
+        "1 su bardağı süt",
+        "Kaşar"
+      ],
+      "steps": [
+        "Tereyağında unu kavur.",
+        "Rendelenmiş domatesi ve 4 su bardağı suyu ekleyip pişir.",
+        "Sütü ekle, bir taşım kaynat.",
+        "Rendelenmiş kaşarla servis et."
+      ]
+    },
+    {
+      "id": "yayla-corbasi",
+      "name": {
+        "tr": "Yayla Çorbası",
+        "en": "Yogurt and Rice Soup",
+        "de": "Joghurtsuppe mit Reis",
+        "fr": "Soupe au yaourt et riz",
+        "es": "Sopa de yogur y arroz",
+        "it": "Zuppa di yogurt e riso"
+      },
+      "summary": {
+        "tr": "Yoğurtlu, pirinçli, naneli şifa çorbası.",
+        "en": "Comforting soup of yogurt, rice and mint.",
+        "de": "Wohltuende Suppe aus Joghurt, Reis und Minze.",
+        "fr": "Soupe réconfortante au yaourt, riz et menthe.",
+        "es": "Sopa reconfortante de yogur, arroz y menta.",
+        "it": "Zuppa confortante di yogurt, riso e menta."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "soup"
+      ],
+      "minutes": 30,
+      "difficulty": 2,
+      "kcal": 210,
+      "place": "çorba",
+      "ingredients": [
+        "1/2 su bardağı pirinç",
+        "1,5 su bardağı yoğurt",
+        "1 yumurta sarısı",
+        "1 yemek kaşığı un",
+        "Kuru nane, tereyağı"
+      ],
+      "steps": [
+        "Pirinci 6 su bardağı suda haşla.",
+        "Yoğurt, yumurta sarısı ve unu çırp; sıcak sudan ekleyerek ılıştır.",
+        "Tencereye yavaşça ekleyip karıştırarak kaynat.",
+        "Naneli tereyağı gezdir."
+      ]
+    },
+    {
+      "id": "mantar-corbasi",
+      "name": {
+        "tr": "Kremalı Mantar Çorbası",
+        "en": "Cream of Mushroom Soup",
+        "de": "Champignoncremesuppe",
+        "fr": "Velouté de champignons",
+        "es": "Crema de champiñones",
+        "it": "Crema di funghi"
+      },
+      "summary": {
+        "tr": "Yumuşak, kremalı mantar çorbası.",
+        "en": "Smooth, creamy mushroom soup.",
+        "de": "Feine, cremige Pilzsuppe.",
+        "fr": "Soupe de champignons onctueuse.",
+        "es": "Sopa cremosa de champiñones.",
+        "it": "Zuppa di funghi cremosa."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "soup"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 230,
+      "place": "çorba",
+      "ingredients": [
+        "300 g mantar",
+        "1 soğan",
+        "2 yemek kaşığı un",
+        "1 su bardağı süt",
+        "Tereyağı"
+      ],
+      "steps": [
+        "Soğan ve mantarı tereyağında kavur.",
+        "Unu ekleyip 1 dakika kavur.",
+        "4 su bardağı su ve sütü ekleyip kaynat.",
+        "İsteğe göre blenderdan geçir."
+      ]
+    },
+    {
+      "id": "kuru-fasulye",
+      "name": {
+        "tr": "Kuru Fasulye",
+        "en": "Turkish White Bean Stew",
+        "de": "Türkischer Bohneneintopf",
+        "fr": "Ragoût de haricots blancs",
+        "es": "Guiso de alubias",
+        "it": "Stufato di fagioli bianchi"
+      },
+      "summary": {
+        "tr": "Salçalı, etli ya da etsiz Türk sofrası klasiği.",
+        "en": "Tomato-paste bean stew, with or without meat.",
+        "de": "Bohnen in Tomatensoße, mit oder ohne Fleisch.",
+        "fr": "Haricots à la sauce tomate, avec ou sans viande.",
+        "es": "Alubias con tomate, con o sin carne.",
+        "it": "Fagioli al pomodoro, con o senza carne."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "budget"
+      ],
+      "minutes": 90,
+      "difficulty": 2,
+      "kcal": 380,
+      "place": "esnaf lokantası",
+      "ingredients": [
+        "2 su bardağı kuru fasulye (geceden ıslatılmış)",
+        "1 soğan",
+        "2 yemek kaşığı salça",
+        "200 g kuşbaşı et (isteğe bağlı)",
+        "Tuz, pul biber"
+      ],
+      "steps": [
+        "Fasulyeyi ön haşla, suyunu süz.",
+        "Soğan ve eti kavur, salçayı ekle.",
+        "Fasulye ve sıcak suyu ekleyip yumuşayana dek pişir.",
+        "Pilav ve turşuyla servis et."
+      ]
+    },
+    {
+      "id": "pilav",
+      "name": {
+        "tr": "Tereyağlı Pirinç Pilavı",
+        "en": "Buttered Rice Pilaf",
+        "de": "Butterreis-Pilaw",
+        "fr": "Riz pilaf au beurre",
+        "es": "Arroz pilaf con mantequilla",
+        "it": "Riso pilaf al burro"
+      },
+      "summary": {
+        "tr": "Tane tane klasik pilav.",
+        "en": "Classic fluffy rice pilaf.",
+        "de": "Klassischer lockerer Reis.",
+        "fr": "Riz pilaf classique bien égrené.",
+        "es": "Arroz pilaf clásico y suelto.",
+        "it": "Classico riso pilaf ben sgranato."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "kids"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 260,
+      "place": "esnaf lokantası",
+      "ingredients": [
+        "1 su bardağı pirinç",
+        "2 yemek kaşığı tel şehriye",
+        "1,5 su bardağı sıcak su",
+        "1 yemek kaşığı tereyağı",
+        "Tuz"
+      ],
+      "steps": [
+        "Pirinci ılık suda bekletip süz.",
+        "Şehriyeyi tereyağında kızart, pirinci ekleyip kavur.",
+        "Sıcak su ve tuzu ekle, kısık ateşte suyunu çekene dek pişir.",
+        "Demlenmeye bırak."
+      ]
+    },
+    {
+      "id": "bulgur-pilavi",
+      "name": {
+        "tr": "Bulgur Pilavı",
+        "en": "Bulgur Pilaf",
+        "de": "Bulgur-Pilaw",
+        "fr": "Pilaf de boulgour",
+        "es": "Pilaf de bulgur",
+        "it": "Pilaf di bulgur"
+      },
+      "summary": {
+        "tr": "Domatesli, biberli doyurucu bulgur.",
+        "en": "Hearty bulgur with tomato and peppers.",
+        "de": "Herzhafter Bulgur mit Tomate und Paprika.",
+        "fr": "Boulgour copieux aux tomates et poivrons.",
+        "es": "Bulgur sustancioso con tomate y pimiento.",
+        "it": "Bulgur sostanzioso con pomodoro e peperoni."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 280,
+      "place": "esnaf lokantası",
+      "ingredients": [
+        "1 su bardağı pilavlık bulgur",
+        "1 soğan",
+        "1 sivri biber",
+        "1 yemek kaşığı salça",
+        "2 su bardağı sıcak su"
+      ],
+      "steps": [
+        "Soğan ve biberi kavur, salçayı ekle.",
+        "Bulguru ekleyip karıştır.",
+        "Su ve tuzu ekle, suyunu çekene dek pişir, demlendir."
+      ]
+    },
+    {
+      "id": "karniyarik",
+      "name": {
+        "tr": "Karnıyarık",
+        "en": "Karnıyarık (Stuffed Aubergine)",
+        "de": "Karnıyarık (Gefüllte Aubergine)",
+        "fr": "Karnıyarık (aubergine farcie)",
+        "es": "Karnıyarık (berenjena rellena)",
+        "it": "Karnıyarık (melanzana ripiena)"
+      },
+      "summary": {
+        "tr": "Kızarmış patlıcan içinde kıymalı harç.",
+        "en": "Fried aubergine filled with minced meat.",
+        "de": "Gebratene Aubergine mit Hackfleischfüllung.",
+        "fr": "Aubergine frite farcie à la viande hachée.",
+        "es": "Berenjena frita rellena de carne picada.",
+        "it": "Melanzana fritta ripiena di carne macinata."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [],
+      "minutes": 60,
+      "difficulty": 2,
+      "kcal": 450,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "4 patlıcan",
+        "250 g kıyma",
+        "1 soğan",
+        "2 domates",
+        "2 sivri biber",
+        "Salça"
+      ],
+      "steps": [
+        "Patlıcanları alacalı soyup kızart ya da fırınla.",
+        "Kıyma, soğan, domates ve biberle harcı pişir.",
+        "Patlıcanları yarıp harcı doldur.",
+        "Salçalı su gezdirip fırında 20 dakika pişir."
+      ]
+    },
+    {
+      "id": "tavuk-sote",
+      "name": {
+        "tr": "Tavuk Sote",
+        "en": "Chicken Sauté",
+        "de": "Hähnchenpfanne",
+        "fr": "Poulet sauté",
+        "es": "Salteado de pollo",
+        "it": "Pollo saltato"
+      },
+      "summary": {
+        "tr": "Sebzeli, hızlı tavada tavuk.",
+        "en": "Quick pan-fried chicken with vegetables.",
+        "de": "Schnelles Pfannenhähnchen mit Gemüse.",
+        "fr": "Poulet rapide à la poêle aux légumes.",
+        "es": "Pollo rápido a la sartén con verduras.",
+        "it": "Pollo veloce in padella con verdure."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "light",
+        "quick",
+        "kids"
+      ],
+      "minutes": 25,
+      "difficulty": 1,
+      "kcal": 320,
+      "place": "tavuk",
+      "ingredients": [
+        "400 g tavuk göğsü",
+        "1 soğan",
+        "2 biber",
+        "1 domates",
+        "Mantar (isteğe bağlı)",
+        "Tuz, kekik"
+      ],
+      "steps": [
+        "Tavuğu kuşbaşı doğra, yüksek ateşte suyunu çekene dek sotele.",
+        "Soğan, biber ve mantarı ekle.",
+        "Domatesi ekleyip 5 dakika pişir, baharatla.",
+        "Pilavla servis et."
+      ]
+    },
+    {
+      "id": "izgara-kofte",
+      "name": {
+        "tr": "Izgara Köfte",
+        "en": "Grilled Meatballs",
+        "de": "Gegrillte Köfte",
+        "fr": "Boulettes grillées",
+        "es": "Albóndigas a la parrilla",
+        "it": "Polpette alla griglia"
+      },
+      "summary": {
+        "tr": "Tavada ya da ızgarada ev köftesi.",
+        "en": "Homemade meatballs, pan-fried or grilled.",
+        "de": "Hausgemachte Köfte aus Pfanne oder Grill.",
+        "fr": "Boulettes maison à la poêle ou au grill.",
+        "es": "Albóndigas caseras a la sartén o parrilla.",
+        "it": "Polpette fatte in casa in padella o alla griglia."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "kids"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 420,
+      "place": "köfteci",
+      "ingredients": [
+        "500 g kıyma",
+        "1 soğan (rendelenmiş)",
+        "1 dilim bayat ekmek",
+        "Kimyon, tuz, karabiber"
+      ],
+      "steps": [
+        "Tüm malzemeyi iyice yoğur, 15 dakika dinlendir.",
+        "Köfte şekli ver.",
+        "Kızgın ızgara ya da tavada iki yüzünü pişir.",
+        "Piyaz ya da salatayla servis et."
+      ]
+    },
+    {
+      "id": "firinda-somon",
+      "name": {
+        "tr": "Fırında Somon",
+        "en": "Baked Salmon",
+        "de": "Ofenlachs",
+        "fr": "Saumon au four",
+        "es": "Salmón al horno",
+        "it": "Salmone al forno"
+      },
+      "summary": {
+        "tr": "Limonlu, dereotlu kolay somon.",
+        "en": "Easy salmon with lemon and dill.",
+        "de": "Einfacher Lachs mit Zitrone und Dill.",
+        "fr": "Saumon facile au citron et à l’aneth.",
+        "es": "Salmón fácil con limón y eneldo.",
+        "it": "Salmone facile con limone e aneto."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "light",
+        "quick"
+      ],
+      "minutes": 25,
+      "difficulty": 1,
+      "kcal": 380,
+      "place": "balık",
+      "ingredients": [
+        "2 dilim somon",
+        "1 limon",
+        "Dereotu",
+        "Zeytinyağı, tuz, karabiber"
+      ],
+      "steps": [
+        "Somonu yağlı kâğıda al, zeytinyağı ve baharat sür.",
+        "Limon dilimleri ve dereotu koy.",
+        "200 °C fırında 15 dakika pişir."
+      ]
+    },
+    {
+      "id": "hamsi-tava",
+      "name": {
+        "tr": "Hamsi Tava",
+        "en": "Fried Anchovies",
+        "de": "Gebratene Sardellen",
+        "fr": "Anchois frits",
+        "es": "Boquerones fritos",
+        "it": "Alici fritte"
+      },
+      "summary": {
+        "tr": "Mısır unlu çıtır Karadeniz klasiği.",
+        "en": "Crispy Black Sea classic in cornmeal.",
+        "de": "Knuspriger Schwarzmeer-Klassiker in Maismehl.",
+        "fr": "Classique croustillant de la mer Noire à la farine de maïs.",
+        "es": "Clásico crujiente del mar Negro con harina de maíz.",
+        "it": "Classico croccante del Mar Nero con farina di mais."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "budget"
+      ],
+      "minutes": 25,
+      "difficulty": 2,
+      "kcal": 400,
+      "place": "balık",
+      "ingredients": [
+        "500 g temizlenmiş hamsi",
+        "1/2 su bardağı mısır unu",
+        "Tuz",
+        "Kızartma yağı"
+      ],
+      "steps": [
+        "Hamsiyi tuzla, mısır ununa bula.",
+        "Tavada yelpaze gibi diz.",
+        "Kızgın yağda iki yüzünü kızart, limon ve soğanla servis et."
+      ]
+    },
+    {
+      "id": "zeytinyagli-fasulye",
+      "name": {
+        "tr": "Zeytinyağlı Taze Fasulye",
+        "en": "Green Beans in Olive Oil",
+        "de": "Grüne Bohnen in Olivenöl",
+        "fr": "Haricots verts à l’huile d’olive",
+        "es": "Judías verdes en aceite de oliva",
+        "it": "Fagiolini all’olio d’oliva"
+      },
+      "summary": {
+        "tr": "Soğuk servis edilen hafif zeytinyağlı.",
+        "en": "Light olive-oil dish served cold.",
+        "de": "Leichtes Olivenölgericht, kalt serviert.",
+        "fr": "Plat léger à l’huile d’olive servi froid.",
+        "es": "Plato ligero en aceite, servido frío.",
+        "it": "Piatto leggero all’olio servito freddo."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "light"
+      ],
+      "minutes": 50,
+      "difficulty": 1,
+      "kcal": 180,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "500 g taze fasulye",
+        "1 soğan",
+        "2 domates",
+        "1/3 su bardağı zeytinyağı",
+        "Tuz, bir tutam şeker"
+      ],
+      "steps": [
+        "Soğanı zeytinyağında öldür.",
+        "Fasulyeyi ekleyip birkaç dakika çevir.",
+        "Domates, tuz, şeker ve az su ekle, kısık ateşte pişir.",
+        "Soğuyunca servis et."
+      ]
+    },
+    {
+      "id": "imam-bayildi",
+      "name": {
+        "tr": "İmam Bayıldı",
+        "en": "İmam Bayıldı (Stuffed Aubergine)",
+        "de": "İmam Bayıldı (Gefüllte Aubergine)",
+        "fr": "İmam Bayıldı (aubergine farcie)",
+        "es": "İmam Bayıldı (berenjena rellena)",
+        "it": "İmam Bayıldı (melanzana ripiena)"
+      },
+      "summary": {
+        "tr": "Soğanlı, domatesli zeytinyağlı patlıcan.",
+        "en": "Aubergine with onion and tomato in olive oil.",
+        "de": "Aubergine mit Zwiebeln und Tomaten in Olivenöl.",
+        "fr": "Aubergine aux oignons et tomates à l’huile.",
+        "es": "Berenjena con cebolla y tomate en aceite.",
+        "it": "Melanzana con cipolla e pomodoro all’olio."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian"
+      ],
+      "minutes": 70,
+      "difficulty": 2,
+      "kcal": 260,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "4 patlıcan",
+        "3 soğan",
+        "3 diş sarımsak",
+        "2 domates",
+        "Zeytinyağı",
+        "Maydanoz"
+      ],
+      "steps": [
+        "Patlıcanları alacalı soy, tuzlu suda beklet ve kızart.",
+        "Soğan ve sarımsağı zeytinyağında kavur, domatesi ekle.",
+        "Patlıcanları yarıp harcı doldur.",
+        "Az suyla fırında 30 dakika pişir."
+      ]
+    },
+    {
+      "id": "nohut-yemegi",
+      "name": {
+        "tr": "Etli Nohut",
+        "en": "Chickpea and Meat Stew",
+        "de": "Kichererbsen mit Fleisch",
+        "fr": "Pois chiches à la viande",
+        "es": "Garbanzos con carne",
+        "it": "Ceci con carne"
+      },
+      "summary": {
+        "tr": "Salçalı, doyurucu nohut yemeği.",
+        "en": "Hearty chickpeas in tomato sauce.",
+        "de": "Herzhafte Kichererbsen in Tomatensoße.",
+        "fr": "Pois chiches copieux à la sauce tomate.",
+        "es": "Garbanzos sustanciosos en salsa de tomate.",
+        "it": "Ceci sostanziosi al pomodoro."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "budget"
+      ],
+      "minutes": 60,
+      "difficulty": 1,
+      "kcal": 400,
+      "place": "esnaf lokantası",
+      "ingredients": [
+        "2 su bardağı haşlanmış nohut",
+        "200 g kuşbaşı et",
+        "1 soğan",
+        "1 yemek kaşığı salça"
+      ],
+      "steps": [
+        "Eti kavur, soğanı ekle.",
+        "Salçayı ekleyip kavur.",
+        "Nohut ve sıcak su ekleyip 30 dakika pişir."
+      ]
+    },
+    {
+      "id": "mantarli-makarna",
+      "name": {
+        "tr": "Kremalı Mantarlı Makarna",
+        "en": "Creamy Mushroom Pasta",
+        "de": "Cremige Pilzpasta",
+        "fr": "Pâtes crémeuses aux champignons",
+        "es": "Pasta cremosa con champiñones",
+        "it": "Pasta cremosa ai funghi"
+      },
+      "summary": {
+        "tr": "Hızlı, kremalı ve doyurucu.",
+        "en": "Quick, creamy and filling.",
+        "de": "Schnell, cremig und sättigend.",
+        "fr": "Rapide, crémeux et rassasiant.",
+        "es": "Rápida, cremosa y saciante.",
+        "it": "Veloce, cremosa e sostanziosa."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "kids"
+      ],
+      "minutes": 20,
+      "difficulty": 1,
+      "kcal": 520,
+      "place": "makarna",
+      "ingredients": [
+        "250 g makarna",
+        "250 g mantar",
+        "1 kutu krema",
+        "1 diş sarımsak",
+        "Parmesan"
+      ],
+      "steps": [
+        "Makarnayı tuzlu suda haşla.",
+        "Mantar ve sarımsağı tereyağında sotele.",
+        "Kremayı ekle, biraz koyulaşsın.",
+        "Makarnayla karıştır, parmesan serp."
+      ]
+    },
+    {
+      "id": "domatesli-makarna",
+      "name": {
+        "tr": "Domates Soslu Makarna",
+        "en": "Tomato Sauce Pasta",
+        "de": "Pasta mit Tomatensoße",
+        "fr": "Pâtes à la sauce tomate",
+        "es": "Pasta con tomate",
+        "it": "Pasta al pomodoro"
+      },
+      "summary": {
+        "tr": "Fesleğenli basit domates sosu.",
+        "en": "Simple tomato sauce with basil.",
+        "de": "Einfache Tomatensoße mit Basilikum.",
+        "fr": "Sauce tomate simple au basilic.",
+        "es": "Salsa de tomate sencilla con albahaca.",
+        "it": "Semplice sugo di pomodoro al basilico."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "budget",
+        "kids"
+      ],
+      "minutes": 20,
+      "difficulty": 1,
+      "kcal": 450,
+      "place": "makarna",
+      "ingredients": [
+        "250 g makarna",
+        "3 domates ya da 1 kutu doğranmış domates",
+        "2 diş sarımsak",
+        "Zeytinyağı, fesleğen"
+      ],
+      "steps": [
+        "Makarnayı haşla.",
+        "Sarımsağı zeytinyağında kokusu çıkana dek çevir.",
+        "Domatesi ekleyip 10 dakika pişir.",
+        "Makarnayla karıştır, fesleğenle servis et."
+      ]
+    },
+    {
+      "id": "manti",
+      "name": {
+        "tr": "Kayseri Mantısı",
+        "en": "Turkish Mantı Dumplings",
+        "de": "Türkische Mantı",
+        "fr": "Raviolis turcs mantı",
+        "es": "Mantı (raviolis turcos)",
+        "it": "Mantı (ravioli turchi)"
+      },
+      "summary": {
+        "tr": "Yoğurtlu, tereyağlı minik mantılar.",
+        "en": "Tiny dumplings with yogurt and butter.",
+        "de": "Winzige Teigtaschen mit Joghurt und Butter.",
+        "fr": "Petits raviolis au yaourt et beurre.",
+        "es": "Pequeños raviolis con yogur y mantequilla.",
+        "it": "Piccoli ravioli con yogurt e burro."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "pastry"
+      ],
+      "minutes": 90,
+      "difficulty": 3,
+      "kcal": 520,
+      "place": "mantı",
+      "ingredients": [
+        "2 su bardağı un",
+        "1 yumurta",
+        "200 g kıyma",
+        "1 soğan",
+        "Sarımsaklı yoğurt",
+        "Pul biberli tereyağı"
+      ],
+      "steps": [
+        "Un, yumurta, tuz ve suyla sert bir hamur yoğur, dinlendir.",
+        "İnce açıp küçük kareler kes.",
+        "Kıymalı harçtan koyup bohça şeklinde kapat.",
+        "Tuzlu suda haşla; yoğurt ve tereyağıyla servis et."
+      ]
+    },
+    {
+      "id": "lahmacun-evde",
+      "name": {
+        "tr": "Ev Lahmacunu",
+        "en": "Homemade Lahmacun",
+        "de": "Hausgemachter Lahmacun",
+        "fr": "Lahmacun maison",
+        "es": "Lahmacun casero",
+        "it": "Lahmacun fatto in casa"
+      },
+      "summary": {
+        "tr": "İnce hamur üstünde kıymalı harç.",
+        "en": "Thin dough topped with spiced mince.",
+        "de": "Dünner Teig mit gewürztem Hackfleisch.",
+        "fr": "Pâte fine garnie de viande hachée épicée.",
+        "es": "Masa fina con carne picada especiada.",
+        "it": "Pasta sottile con carne macinata speziata."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "pastry"
+      ],
+      "minutes": 60,
+      "difficulty": 2,
+      "kcal": 380,
+      "place": "lahmacun",
+      "ingredients": [
+        "3 su bardağı un",
+        "1 paket maya",
+        "250 g kıyma",
+        "1 soğan",
+        "1 domates",
+        "1 kapya biber",
+        "Maydanoz, salça"
+      ],
+      "steps": [
+        "Mayalı hamuru yoğurup 30 dakika dinlendir.",
+        "Harcı rondodan geçir.",
+        "Hamuru ince aç, harcı ince yay.",
+        "Çok sıcak fırında 8–10 dakika pişir."
+      ]
+    },
+    {
+      "id": "firin-sebze",
+      "name": {
+        "tr": "Sebzeli Fırın Patates",
+        "en": "Roast Potatoes and Vegetables",
+        "de": "Ofenkartoffeln mit Gemüse",
+        "fr": "Pommes de terre et légumes rôtis",
+        "es": "Patatas y verduras al horno",
+        "it": "Patate e verdure al forno"
+      },
+      "summary": {
+        "tr": "Fırında baharatlı sebze ve patates.",
+        "en": "Spiced vegetables and potatoes from the oven.",
+        "de": "Gewürztes Gemüse und Kartoffeln aus dem Ofen.",
+        "fr": "Légumes et pommes de terre épicés au four.",
+        "es": "Verduras y patatas especiadas al horno.",
+        "it": "Verdure e patate speziate al forno."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "kids"
+      ],
+      "minutes": 45,
+      "difficulty": 1,
+      "kcal": 330,
+      "place": "restoran",
+      "ingredients": [
+        "4 patates",
+        "1 kabak",
+        "1 havuç",
+        "1 soğan",
+        "Zeytinyağı, kekik, pul biber"
+      ],
+      "steps": [
+        "Sebzeleri iri doğra.",
+        "Zeytinyağı ve baharatla harmanla.",
+        "200 °C fırında 35 dakika pişir."
+      ]
+    },
+    {
+      "id": "tavuk-wrap",
+      "name": {
+        "tr": "Tavuk Dürüm",
+        "en": "Chicken Wrap",
+        "de": "Hähnchen-Wrap",
+        "fr": "Wrap au poulet",
+        "es": "Wrap de pollo",
+        "it": "Wrap di pollo"
+      },
+      "summary": {
+        "tr": "Lavaşta tavuk, yeşillik ve yoğurtlu sos.",
+        "en": "Chicken, greens and yogurt sauce in flatbread.",
+        "de": "Hähnchen, Salat und Joghurtsoße im Fladenbrot.",
+        "fr": "Poulet, verdure et sauce yaourt en galette.",
+        "es": "Pollo, verdura y salsa de yogur en pan plano.",
+        "it": "Pollo, verdure e salsa allo yogurt in piadina."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "quick",
+        "kids"
+      ],
+      "minutes": 20,
+      "difficulty": 1,
+      "kcal": 450,
+      "place": "dürüm",
+      "ingredients": [
+        "2 lavaş",
+        "250 g tavuk göğsü",
+        "Marul, domates",
+        "Yoğurt, sarımsak"
+      ],
+      "steps": [
+        "Tavuğu ince doğrayıp baharatla tavada pişir.",
+        "Lavaşı ısıt.",
+        "Tavuk, yeşillik ve yoğurtlu sosu koyup sar."
+      ]
+    },
+    {
+      "id": "sebzeli-noodle",
+      "name": {
+        "tr": "Sebzeli Erişte Sote",
+        "en": "Vegetable Stir-Fried Noodles",
+        "de": "Gebratene Gemüsenudeln",
+        "fr": "Nouilles sautées aux légumes",
+        "es": "Fideos salteados con verduras",
+        "it": "Noodle saltati con verdure"
+      },
+      "summary": {
+        "tr": "Tavada sebzeli, soya soslu erişte.",
+        "en": "Noodles with vegetables and soy sauce.",
+        "de": "Nudeln mit Gemüse und Sojasoße.",
+        "fr": "Nouilles aux légumes et sauce soja.",
+        "es": "Fideos con verduras y salsa de soja.",
+        "it": "Noodle con verdure e salsa di soia."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick"
+      ],
+      "minutes": 20,
+      "difficulty": 1,
+      "kcal": 430,
+      "place": "uzak doğu",
+      "ingredients": [
+        "200 g erişte",
+        "1 havuç",
+        "1 kabak",
+        "1 biber",
+        "Soya sosu, sarımsak"
+      ],
+      "steps": [
+        "Erişteyi haşla.",
+        "Sebzeleri ince doğrayıp yüksek ateşte sotele.",
+        "Erişte ve soya sosunu ekleyip karıştır."
+      ]
+    },
+    {
+      "id": "mercimek-koftesi",
+      "name": {
+        "tr": "Mercimek Köftesi",
+        "en": "Lentil Patties",
+        "de": "Linsenbällchen",
+        "fr": "Boulettes de lentilles",
+        "es": "Croquetas de lentejas",
+        "it": "Polpette di lenticchie"
+      },
+      "summary": {
+        "tr": "Bulgurlu, yeşillikli, marulla servis.",
+        "en": "With bulgur and herbs, served in lettuce.",
+        "de": "Mit Bulgur und Kräutern, im Salatblatt.",
+        "fr": "Au boulgour et herbes, servies en feuille de laitue.",
+        "es": "Con bulgur y hierbas, en hojas de lechuga.",
+        "it": "Con bulgur ed erbe, servite nella lattuga."
+      },
+      "meals": [
+        "lunch",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "budget"
+      ],
+      "minutes": 40,
+      "difficulty": 1,
+      "kcal": 260,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "1 su bardağı kırmızı mercimek",
+        "1 su bardağı ince bulgur",
+        "1 soğan",
+        "1 yemek kaşığı salça",
+        "Yeşil soğan, maydanoz, kimyon"
+      ],
+      "steps": [
+        "Mercimeği 2,5 su bardağı suda haşla, sıcakken bulguru ekleyip kapağı kapat.",
+        "Soğanı salçayla kavur, karışıma ekle.",
+        "Ilıyınca yeşillik ve baharatla yoğur.",
+        "Şekil verip marulla servis et."
+      ]
+    },
+    {
+      "id": "tavuk-salata",
+      "name": {
+        "tr": "Izgara Tavuklu Salata",
+        "en": "Grilled Chicken Salad",
+        "de": "Salat mit gegrilltem Hähnchen",
+        "fr": "Salade au poulet grillé",
+        "es": "Ensalada de pollo a la parrilla",
+        "it": "Insalata di pollo alla griglia"
+      },
+      "summary": {
+        "tr": "Yeşillik, tavuk ve zeytinyağlı sos.",
+        "en": "Greens, chicken and olive-oil dressing.",
+        "de": "Blattsalat, Hähnchen und Olivenöl-Dressing.",
+        "fr": "Verdure, poulet et vinaigrette à l’huile.",
+        "es": "Verdura, pollo y aliño de aceite.",
+        "it": "Verdure, pollo e condimento all’olio."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "light",
+        "quick"
+      ],
+      "minutes": 20,
+      "difficulty": 1,
+      "kcal": 320,
+      "place": "salata",
+      "ingredients": [
+        "200 g tavuk göğsü",
+        "Marul, roka",
+        "Domates, salatalık",
+        "Zeytinyağı, limon"
+      ],
+      "steps": [
+        "Tavuğu baharatla ızgarada pişir, dilimle.",
+        "Yeşillik ve sebzeleri doğra.",
+        "Zeytinyağı ve limonla harmanlayıp tavuğu üstüne koy."
+      ]
+    },
+    {
+      "id": "coban-salata",
+      "name": {
+        "tr": "Çoban Salata",
+        "en": "Shepherd’s Salad",
+        "de": "Hirtensalat",
+        "fr": "Salade du berger",
+        "es": "Ensalada pastora",
+        "it": "Insalata del pastore"
+      },
+      "summary": {
+        "tr": "Domates, salatalık, biber ve soğan.",
+        "en": "Tomato, cucumber, pepper and onion.",
+        "de": "Tomate, Gurke, Paprika und Zwiebel.",
+        "fr": "Tomate, concombre, poivron et oignon.",
+        "es": "Tomate, pepino, pimiento y cebolla.",
+        "it": "Pomodoro, cetriolo, peperone e cipolla."
+      },
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "quick",
+        "budget"
+      ],
+      "minutes": 10,
+      "difficulty": 1,
+      "kcal": 120,
+      "place": "salata",
+      "ingredients": [
+        "2 domates",
+        "2 salatalık",
+        "1 sivri biber",
+        "1 küçük soğan",
+        "Maydanoz, zeytinyağı, limon"
+      ],
+      "steps": [
+        "Tüm sebzeleri küçük doğra.",
+        "Zeytinyağı, limon ve tuzla harmanla."
+      ]
+    },
+    {
+      "id": "pizza-evde",
+      "name": {
+        "tr": "Ev Pizzası",
+        "en": "Homemade Pizza",
+        "de": "Hausgemachte Pizza",
+        "fr": "Pizza maison",
+        "es": "Pizza casera",
+        "it": "Pizza fatta in casa"
+      },
+      "summary": {
+        "tr": "Mayalı hamur, domates sos ve kaşar.",
+        "en": "Yeast dough, tomato sauce and cheese.",
+        "de": "Hefeteig, Tomatensoße und Käse.",
+        "fr": "Pâte levée, sauce tomate et fromage.",
+        "es": "Masa con levadura, tomate y queso.",
+        "it": "Impasto lievitato, pomodoro e formaggio."
+      },
+      "meals": [
+        "dinner"
+      ],
+      "tags": [
+        "kids",
+        "pastry"
+      ],
+      "minutes": 60,
+      "difficulty": 2,
+      "kcal": 600,
+      "place": "pizza",
+      "ingredients": [
+        "2 su bardağı un",
+        "1 paket maya",
+        "Domates sosu",
+        "Kaşar",
+        "Sevdiğin malzemeler"
+      ],
+      "steps": [
+        "Hamuru yoğurup 30 dakika mayalandır.",
+        "Tepsiye aç, sosu sür.",
+        "Kaşar ve malzemeleri yay.",
+        "220 °C fırında 12–15 dakika pişir."
+      ]
+    },
+    {
+      "id": "hamburger-evde",
+      "name": {
+        "tr": "Ev Hamburgeri",
+        "en": "Homemade Burger",
+        "de": "Hausgemachter Burger",
+        "fr": "Burger maison",
+        "es": "Hamburguesa casera",
+        "it": "Hamburger fatto in casa"
+      },
+      "summary": {
+        "tr": "Ev köftesi ile sulu hamburger.",
+        "en": "Juicy burger with a homemade patty.",
+        "de": "Saftiger Burger mit hausgemachtem Patty.",
+        "fr": "Burger juteux avec steak maison.",
+        "es": "Hamburguesa jugosa con carne casera.",
+        "it": "Hamburger succoso con polpetta fatta in casa."
+      },
+      "meals": [
+        "dinner"
+      ],
+      "tags": [
+        "kids"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 650,
+      "place": "hamburger",
+      "ingredients": [
+        "400 g kıyma",
+        "2 hamburger ekmeği",
+        "Cheddar",
+        "Marul, domates, turşu"
+      ],
+      "steps": [
+        "Kıymayı tuz ve karabiberle yoğurup iki köfte yap.",
+        "Tavada her yüzünü 3–4 dakika pişir, peyniri eritmek için kapakla.",
+        "Ekmeği kızart, malzemeleri dizip birleştir."
+      ]
+    },
+    {
+      "id": "kebap-disarida",
+      "name": {
+        "tr": "Adana Kebap",
+        "en": "Adana Kebab",
+        "de": "Adana-Kebab",
+        "fr": "Kebab Adana",
+        "es": "Kebab Adana",
+        "it": "Kebab Adana"
+      },
+      "summary": {
+        "tr": "Dışarıda yemek için acılı kebap.",
+        "en": "A spicy kebab for eating out.",
+        "de": "Scharfer Kebab zum Auswärtsessen.",
+        "fr": "Un kebab épicé à manger dehors.",
+        "es": "Un kebab picante para comer fuera.",
+        "it": "Un kebab piccante da mangiare fuori."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [],
+      "minutes": 40,
+      "difficulty": 3,
+      "kcal": 650,
+      "place": "kebap",
+      "ingredients": [
+        "500 g zırh kıyma",
+        "Kuyruk yağı",
+        "Kırmızı biber",
+        "Pul biber, tuz"
+      ],
+      "steps": [
+        "Kıyma, yağ ve biberleri yoğurup soğut.",
+        "Şişlere yassı şekilde geçir.",
+        "Közde çevirerek pişir.",
+        "Lavaş, közlenmiş domates ve biberle servis et."
+      ]
+    },
+    {
+      "id": "pide-disarida",
+      "name": {
+        "tr": "Kıymalı Pide",
+        "en": "Minced Meat Pide",
+        "de": "Pide mit Hackfleisch",
+        "fr": "Pide à la viande hachée",
+        "es": "Pide de carne picada",
+        "it": "Pide con carne macinata"
+      },
+      "summary": {
+        "tr": "Tırnaklı, kıymalı fırın pidesi.",
+        "en": "Boat-shaped oven flatbread with mince.",
+        "de": "Schiffchenförmiges Fladenbrot mit Hackfleisch.",
+        "fr": "Pain plat en barque à la viande hachée.",
+        "es": "Pan plano en forma de barca con carne.",
+        "it": "Pane piatto a barchetta con carne macinata."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "kids",
+        "pastry"
+      ],
+      "minutes": 60,
+      "difficulty": 2,
+      "kcal": 580,
+      "place": "pide",
+      "ingredients": [
+        "3 su bardağı un",
+        "1 paket maya",
+        "250 g kıyma",
+        "1 soğan",
+        "Domates, biber"
+      ],
+      "steps": [
+        "Mayalı hamuru dinlendir.",
+        "Kıymalı harcı hazırla.",
+        "Hamuru uzun aç, harcı koy, kenarlarını kıvır.",
+        "Sıcak fırında 10–12 dakika pişir."
+      ]
+    },
+    {
+      "id": "doner-disarida",
+      "name": {
+        "tr": "Tavuk Döner",
+        "en": "Chicken Döner",
+        "de": "Hähnchen-Döner",
+        "fr": "Döner au poulet",
+        "es": "Döner de pollo",
+        "it": "Döner di pollo"
+      },
+      "summary": {
+        "tr": "Dışarıda pratik bir öğün.",
+        "en": "A practical meal out.",
+        "de": "Eine praktische Mahlzeit unterwegs.",
+        "fr": "Un repas pratique à l’extérieur.",
+        "es": "Una comida práctica fuera.",
+        "it": "Un pasto pratico fuori."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "quick"
+      ],
+      "minutes": 15,
+      "difficulty": 1,
+      "kcal": 550,
+      "place": "döner",
+      "ingredients": [
+        "Tavuk but",
+        "Yoğurt, salça, baharat",
+        "Lavaş veya ekmek"
+      ],
+      "steps": [
+        "Tavuğu yoğurt ve baharatla marine et.",
+        "Tavada ya da fırında ince dilimleyerek pişir.",
+        "Ekmek arası ya da dürüm yap."
+      ]
+    },
+    {
+      "id": "sushi-disarida",
+      "name": {
+        "tr": "Suşi",
+        "en": "Sushi",
+        "de": "Sushi",
+        "fr": "Sushi",
+        "es": "Sushi",
+        "it": "Sushi"
+      },
+      "summary": {
+        "tr": "Dışarıda farklı bir akşam yemeği.",
+        "en": "A different dinner out.",
+        "de": "Ein besonderes Abendessen auswärts.",
+        "fr": "Un dîner différent à l’extérieur.",
+        "es": "Una cena diferente fuera.",
+        "it": "Una cena diversa fuori."
+      },
+      "meals": [
+        "dinner"
+      ],
+      "tags": [
+        "light"
+      ],
+      "minutes": 60,
+      "difficulty": 3,
+      "kcal": 450,
+      "place": "suşi",
+      "ingredients": [
+        "Suşi pirinci",
+        "Nori",
+        "Somon veya salatalık",
+        "Pirinç sirkesi"
+      ],
+      "steps": [
+        "Pirinci haşlayıp sirkeyle tatlandır.",
+        "Noriyi hasıra koy, pirinci yay.",
+        "Malzemeyi koyup sar ve dilimle."
+      ]
+    },
+    {
+      "id": "pogaca",
+      "name": {
+        "tr": "Peynirli Poğaça",
+        "en": "Cheese Poğaça",
+        "de": "Käse-Poğaça",
+        "fr": "Poğaça au fromage",
+        "es": "Poğaça de queso",
+        "it": "Poğaça al formaggio"
+      },
+      "summary": {
+        "tr": "Yumuşacık, peynirli çay saati poğaçası.",
+        "en": "Soft cheese-filled buns for tea time.",
+        "de": "Weiche Käsebrötchen zur Teezeit.",
+        "fr": "Petits pains moelleux au fromage pour le thé.",
+        "es": "Bollos tiernos de queso para la merienda.",
+        "it": "Panini morbidi al formaggio per il tè."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "kids",
+        "pastry"
+      ],
+      "minutes": 60,
+      "difficulty": 2,
+      "kcal": 260,
+      "place": "fırın",
+      "ingredients": [
+        "3,5 su bardağı un",
+        "1 su bardağı ılık süt",
+        "1/2 su bardağı sıvı yağ",
+        "1 paket instant maya",
+        "1 yumurta (sarısı üstüne)",
+        "200 g beyaz peynir, maydanoz"
+      ],
+      "steps": [
+        "Süt, yağ, maya, tuz, yumurta akı ve unla yumuşak hamur yoğur, 30 dakika mayalandır.",
+        "Ceviz büyüklüğünde bezeler yap, içine peynirli harç koy.",
+        "Üzerine yumurta sarısı sür, susam serp.",
+        "180 °C fırında kızarana dek pişir."
+      ]
+    },
+    {
+      "id": "kek",
+      "name": {
+        "tr": "Kakaolu Mozaik Kek",
+        "en": "Marble Cake",
+        "de": "Marmorkuchen",
+        "fr": "Gâteau marbré",
+        "es": "Bizcocho marmolado",
+        "it": "Torta marmorizzata"
+      },
+      "summary": {
+        "tr": "Çay saatinin klasik keki.",
+        "en": "The classic tea-time cake.",
+        "de": "Der klassische Kuchen zur Teezeit.",
+        "fr": "Le gâteau classique du goûter.",
+        "es": "El bizcocho clásico de la merienda.",
+        "it": "La classica torta per il tè."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "kids",
+        "sweet"
+      ],
+      "minutes": 55,
+      "difficulty": 1,
+      "kcal": 300,
+      "place": "pastane",
+      "ingredients": [
+        "3 yumurta",
+        "1 su bardağı şeker",
+        "1 su bardağı süt",
+        "1/2 su bardağı sıvı yağ",
+        "2,5 su bardağı un",
+        "1 paket kabartma tozu",
+        "2 yemek kaşığı kakao",
+        "Vanilya"
+      ],
+      "steps": [
+        "Yumurta ve şekeri köpürene dek çırp.",
+        "Süt ve yağı ekle, un, kabartma tozu ve vanilyayı ekleyip karıştır.",
+        "Karışımın yarısına kakao ekle; iki karışımı kalıba sırayla dök.",
+        "170 °C fırında 40 dakika pişir, kürdan temiz çıkınca al."
+      ]
+    },
+    {
+      "id": "limonlu-kek",
+      "name": {
+        "tr": "Limonlu Kek",
+        "en": "Lemon Cake",
+        "de": "Zitronenkuchen",
+        "fr": "Gâteau au citron",
+        "es": "Bizcocho de limón",
+        "it": "Torta al limone"
+      },
+      "summary": {
+        "tr": "Mis kokulu, nemli limonlu kek.",
+        "en": "Fragrant, moist lemon cake.",
+        "de": "Duftender, saftiger Zitronenkuchen.",
+        "fr": "Gâteau au citron parfumé et moelleux.",
+        "es": "Bizcocho de limón aromático y jugoso.",
+        "it": "Torta al limone profumata e soffice."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "sweet"
+      ],
+      "minutes": 50,
+      "difficulty": 1,
+      "kcal": 290,
+      "place": "pastane",
+      "ingredients": [
+        "3 yumurta",
+        "1 su bardağı şeker",
+        "1 limonun kabuğu ve suyu",
+        "1 su bardağı yoğurt",
+        "1/2 su bardağı sıvı yağ",
+        "2,5 su bardağı un",
+        "1 paket kabartma tozu"
+      ],
+      "steps": [
+        "Yumurta ve şekeri çırp.",
+        "Yoğurt, yağ, limon suyu ve kabuğunu ekle.",
+        "Un ve kabartma tozunu ekleyip karıştır.",
+        "170 °C fırında 35–40 dakika pişir."
+      ]
+    },
+    {
+      "id": "borek",
+      "name": {
+        "tr": "Ispanaklı Kol Böreği",
+        "en": "Spinach Börek Roll",
+        "de": "Spinat-Börek",
+        "fr": "Börek roulé aux épinards",
+        "es": "Börek enrollado de espinacas",
+        "it": "Börek arrotolato agli spinaci"
+      },
+      "summary": {
+        "tr": "Yufkadan çıtır ıspanaklı börek.",
+        "en": "Crispy filo pastry with spinach.",
+        "de": "Knuspriges Yufka-Gebäck mit Spinat.",
+        "fr": "Feuilleté croustillant aux épinards.",
+        "es": "Hojaldre crujiente de espinacas.",
+        "it": "Sfoglia croccante agli spinaci."
+      },
+      "meals": [
+        "breakfast",
+        "lunch",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "pastry"
+      ],
+      "minutes": 60,
+      "difficulty": 2,
+      "kcal": 380,
+      "place": "börekçi",
+      "ingredients": [
+        "3 yaprak yufka",
+        "1 bağ ıspanak",
+        "1 soğan",
+        "100 g beyaz peynir",
+        "1 su bardağı süt",
+        "1 yumurta, 1/2 su bardağı sıvı yağ"
+      ],
+      "steps": [
+        "Ispanağı soğanla kavur, peynir ekle.",
+        "Süt, yumurta ve yağı çırp.",
+        "Yufkaları sosla ıslatıp harcı koy, rulo yap ve tepsiye kıvır.",
+        "180 °C fırında 40 dakika pişir."
+      ]
+    },
+    {
+      "id": "su-boregi",
+      "name": {
+        "tr": "Su Böreği",
+        "en": "Su Böreği (Layered Pastry)",
+        "de": "Su Böreği (Schichtgebäck)",
+        "fr": "Su böreği (feuilleté)",
+        "es": "Su böreği (hojaldre)",
+        "it": "Su böreği (sfoglia a strati)"
+      },
+      "summary": {
+        "tr": "Haşlanmış yufka katlarıyla zahmetli lezzet.",
+        "en": "A labour of love with boiled pastry layers.",
+        "de": "Aufwendig, mit gekochten Teigschichten.",
+        "fr": "Un délice laborieux aux feuilles bouillies.",
+        "es": "Delicia laboriosa con capas de masa hervida.",
+        "it": "Una delizia laboriosa con strati di pasta bollita."
+      },
+      "meals": [
+        "breakfast",
+        "lunch"
+      ],
+      "tags": [
+        "vegetarian",
+        "pastry"
+      ],
+      "minutes": 120,
+      "difficulty": 3,
+      "kcal": 420,
+      "place": "börekçi",
+      "ingredients": [
+        "Ev yapımı yufka hamuru (4 yumurta, un)",
+        "300 g beyaz peynir",
+        "Maydanoz",
+        "150 g tereyağı"
+      ],
+      "steps": [
+        "Hamuru bezelere ayırıp ince aç.",
+        "Yufkaları kaynar suda haşlayıp soğuk suya al.",
+        "Tepside tereyağı ve peynirle kat kat diz.",
+        "Fırında üstü kızarana dek pişir."
+      ]
+    },
+    {
+      "id": "acma",
+      "name": {
+        "tr": "Açma",
+        "en": "Açma (Soft Bun)",
+        "de": "Açma (Weiches Hefegebäck)",
+        "fr": "Açma (brioche)",
+        "es": "Açma (bollo tierno)",
+        "it": "Açma (panino morbido)"
+      },
+      "summary": {
+        "tr": "Yumuşak, katmerli çörek.",
+        "en": "Soft, layered bread ring.",
+        "de": "Weicher, geschichteter Kringel.",
+        "fr": "Couronne briochée feuilletée.",
+        "es": "Rosca tierna en capas.",
+        "it": "Ciambella morbida a strati."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "kids",
+        "pastry"
+      ],
+      "minutes": 90,
+      "difficulty": 2,
+      "kcal": 320,
+      "place": "fırın",
+      "ingredients": [
+        "3,5 su bardağı un",
+        "1 su bardağı süt",
+        "1 paket maya",
+        "1 yemek kaşığı şeker",
+        "Margarin veya tereyağı"
+      ],
+      "steps": [
+        "Mayalı hamuru yoğurup kabart.",
+        "Bezeleri uzun aç, yağ sür, rulo yapıp halka şekli ver.",
+        "Yeniden kabarınca yumurta sür.",
+        "180 °C fırında pişir."
+      ]
+    },
+    {
+      "id": "kurabiye",
+      "name": {
+        "tr": "Un Kurabiyesi",
+        "en": "Melt-in-the-Mouth Cookies",
+        "de": "Mürbe Butterplätzchen",
+        "fr": "Sablés fondants",
+        "es": "Galletas que se deshacen",
+        "it": "Biscotti friabili"
+      },
+      "summary": {
+        "tr": "Ağızda dağılan klasik kurabiye.",
+        "en": "Classic cookies that melt in the mouth.",
+        "de": "Klassische Plätzchen, die auf der Zunge zergehen.",
+        "fr": "Biscuits classiques qui fondent en bouche.",
+        "es": "Galletas clásicas que se deshacen en la boca.",
+        "it": "Biscotti classici che si sciolgono in bocca."
+      },
+      "meals": [
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "kids",
+        "sweet"
+      ],
+      "minutes": 40,
+      "difficulty": 1,
+      "kcal": 150,
+      "place": "pastane",
+      "ingredients": [
+        "125 g tereyağı",
+        "1/2 su bardağı pudra şekeri",
+        "1/2 su bardağı sıvı yağ",
+        "1/2 su bardağı nişasta",
+        "Aldığı kadar un"
+      ],
+      "steps": [
+        "Tereyağı ve pudra şekerini krema kıvamına getir.",
+        "Yağ, nişasta ve unu ekleyip yumuşak hamur yap.",
+        "Şekil verip tepsiye diz.",
+        "170 °C fırında rengi dönmeden pişir."
+      ]
+    },
+    {
+      "id": "sutlac",
+      "name": {
+        "tr": "Fırın Sütlaç",
+        "en": "Baked Rice Pudding",
+        "de": "Gebackener Milchreis",
+        "fr": "Riz au lait gratiné",
+        "es": "Arroz con leche al horno",
+        "it": "Budino di riso al forno"
+      },
+      "summary": {
+        "tr": "Üstü kızarmış klasik sütlü tatlı.",
+        "en": "Classic milk pudding with a browned top.",
+        "de": "Klassischer Milchpudding mit gebräunter Haube.",
+        "fr": "Dessert lacté classique au dessus doré.",
+        "es": "Postre lácteo clásico dorado por encima.",
+        "it": "Dolce al latte classico con crosticina."
+      },
+      "meals": [
+        "dinner",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "sweet"
+      ],
+      "minutes": 60,
+      "difficulty": 2,
+      "kcal": 280,
+      "place": "muhallebici",
+      "ingredients": [
+        "1 litre süt",
+        "1/2 su bardağı pirinç",
+        "1 su bardağı şeker",
+        "2 yemek kaşığı pirinç unu"
+      ],
+      "steps": [
+        "Pirinci 1 su bardağı suda haşla.",
+        "Sütü ekle, kaynayınca şekeri ekle.",
+        "Pirinç ununu az sütle açıp ekle, koyulaşana dek karıştır.",
+        "Kaselere al, fırının üst ızgarasında üstünü kızart."
+      ]
+    },
+    {
+      "id": "irmik-helvasi",
+      "name": {
+        "tr": "İrmik Helvası",
+        "en": "Semolina Halva",
+        "de": "Grieß-Helva",
+        "fr": "Halva de semoule",
+        "es": "Halva de sémola",
+        "it": "Halva di semola"
+      },
+      "summary": {
+        "tr": "Sütlü, cevizli sıcak tatlı.",
+        "en": "Warm dessert with milk and walnuts.",
+        "de": "Warmes Dessert mit Milch und Walnüssen.",
+        "fr": "Dessert chaud au lait et aux noix.",
+        "es": "Postre caliente con leche y nueces.",
+        "it": "Dolce caldo con latte e noci."
+      },
+      "meals": [
+        "dinner",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "sweet"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 330,
+      "place": "tatlıcı",
+      "ingredients": [
+        "1 su bardağı irmik",
+        "2 yemek kaşığı tereyağı",
+        "1 su bardağı süt + 1 su bardağı su",
+        "1 su bardağı şeker",
+        "Ceviz"
+      ],
+      "steps": [
+        "Süt, su ve şekeri ısıt.",
+        "İrmiği tereyağıyla rengi dönene dek kavur, cevizi ekle.",
+        "Sıcak şerbeti ekle, kapağı kapatıp demlendir."
+      ]
+    },
+    {
+      "id": "puding",
+      "name": {
+        "tr": "Kakaolu Puding",
+        "en": "Chocolate Pudding",
+        "de": "Schokoladenpudding",
+        "fr": "Crème au chocolat",
+        "es": "Natillas de chocolate",
+        "it": "Budino al cioccolato"
+      },
+      "summary": {
+        "tr": "Çocukların sevdiği pratik tatlı.",
+        "en": "A quick dessert kids love.",
+        "de": "Schnelles Dessert, das Kinder lieben.",
+        "fr": "Un dessert rapide qu’adorent les enfants.",
+        "es": "Un postre rápido que encanta a los niños.",
+        "it": "Un dolce veloce amato dai bambini."
+      },
+      "meals": [
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "kids",
+        "sweet"
+      ],
+      "minutes": 20,
+      "difficulty": 1,
+      "kcal": 220,
+      "place": "tatlıcı",
+      "ingredients": [
+        "500 ml süt",
+        "3 yemek kaşığı şeker",
+        "2 yemek kaşığı nişasta",
+        "1 yemek kaşığı kakao",
+        "1 tatlı kaşığı tereyağı"
+      ],
+      "steps": [
+        "Süt, şeker, nişasta ve kakaoyu soğukken karıştır.",
+        "Orta ateşte koyulaşana dek karıştırarak pişir.",
+        "Tereyağını ekle, kaselere bölüp soğut."
+      ]
+    },
+    {
+      "id": "meyve-tabagi",
+      "name": {
+        "tr": "Meyve ve Yoğurt Kâsesi",
+        "en": "Fruit and Yogurt Bowl",
+        "de": "Obst-Joghurt-Schale",
+        "fr": "Bol de fruits et yaourt",
+        "es": "Bol de fruta y yogur",
+        "it": "Ciotola di frutta e yogurt"
+      },
+      "summary": {
+        "tr": "Yoğurt, mevsim meyvesi ve granola.",
+        "en": "Yogurt, seasonal fruit and granola.",
+        "de": "Joghurt, Saisonobst und Granola.",
+        "fr": "Yaourt, fruits de saison et granola.",
+        "es": "Yogur, fruta de temporada y granola.",
+        "it": "Yogurt, frutta di stagione e granola."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "quick"
+      ],
+      "minutes": 5,
+      "difficulty": 1,
+      "kcal": 220,
+      "place": "kafe",
+      "ingredients": [
+        "1 kâse yoğurt",
+        "Mevsim meyveleri",
+        "2 yemek kaşığı granola",
+        "1 tatlı kaşığı bal"
+      ],
+      "steps": [
+        "Yoğurdu kâseye al.",
+        "Doğranmış meyve ve granolayı ekle.",
+        "Bal gezdir."
+      ]
+    },
+    {
+      "id": "smoothie",
+      "name": {
+        "tr": "Muzlu Çilekli Smoothie",
+        "en": "Banana Strawberry Smoothie",
+        "de": "Bananen-Erdbeer-Smoothie",
+        "fr": "Smoothie banane-fraise",
+        "es": "Batido de plátano y fresa",
+        "it": "Frullato banana e fragola"
+      },
+      "summary": {
+        "tr": "Hızlı ve serinletici ara öğün.",
+        "en": "A quick, refreshing snack.",
+        "de": "Schneller, erfrischender Snack.",
+        "fr": "Un en-cas rapide et rafraîchissant.",
+        "es": "Un tentempié rápido y refrescante.",
+        "it": "Uno spuntino veloce e rinfrescante."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "quick",
+        "kids"
+      ],
+      "minutes": 5,
+      "difficulty": 1,
+      "kcal": 200,
+      "place": "kafe",
+      "ingredients": [
+        "1 muz",
+        "Bir avuç çilek",
+        "1 su bardağı süt veya yoğurt",
+        "1 tatlı kaşığı bal"
+      ],
+      "steps": [
+        "Tüm malzemeyi blenderdan geçir.",
+        "Soğuk servis et."
+      ]
+    },
+    {
+      "id": "humus",
+      "name": {
+        "tr": "Humus",
+        "en": "Hummus",
+        "de": "Hummus",
+        "fr": "Houmous",
+        "es": "Hummus",
+        "it": "Hummus"
+      },
+      "summary": {
+        "tr": "Nohut, tahin ve limonla sürülebilir meze.",
+        "en": "Chickpea, tahini and lemon dip.",
+        "de": "Dip aus Kichererbsen, Tahin und Zitrone.",
+        "fr": "Tartinade de pois chiches, tahini et citron.",
+        "es": "Crema de garbanzos, tahini y limón.",
+        "it": "Crema di ceci, tahina e limone."
+      },
+      "meals": [
+        "lunch",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "budget"
+      ],
+      "minutes": 15,
+      "difficulty": 1,
+      "kcal": 230,
+      "place": "meze",
+      "ingredients": [
+        "2 su bardağı haşlanmış nohut",
+        "3 yemek kaşığı tahin",
+        "1 limon",
+        "1 diş sarımsak",
+        "Zeytinyağı, kimyon"
+      ],
+      "steps": [
+        "Tüm malzemeyi blenderdan pürüzsüz olana dek geçir.",
+        "Gerekirse biraz su ekle.",
+        "Zeytinyağı ve pul biberle servis et."
+      ]
+    },
+    {
+      "id": "cig-kofte-vegan",
+      "name": {
+        "tr": "Etsiz Çiğ Köfte",
+        "en": "Vegan Çiğ Köfte",
+        "de": "Vegane Çiğ Köfte",
+        "fr": "Çiğ köfte végane",
+        "es": "Çiğ köfte vegana",
+        "it": "Çiğ köfte vegana"
+      },
+      "summary": {
+        "tr": "Bulgurlu, isotlu, marula sarılı.",
+        "en": "Spicy bulgur wrapped in lettuce.",
+        "de": "Würziger Bulgur im Salatblatt.",
+        "fr": "Boulgour épicé roulé dans la laitue.",
+        "es": "Bulgur picante envuelto en lechuga.",
+        "it": "Bulgur piccante avvolto nella lattuga."
+      },
+      "meals": [
+        "lunch",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "minutes": 40,
+      "difficulty": 2,
+      "kcal": 250,
+      "place": "çiğ köfte",
+      "ingredients": [
+        "2 su bardağı çiğ köftelik bulgur",
+        "2 yemek kaşığı isot",
+        "1 yemek kaşığı biber salçası",
+        "1 soğan",
+        "Nar ekşisi, yeşillik"
+      ],
+      "steps": [
+        "Bulgur, isot ve salçayı az suyla uzun süre yoğur.",
+        "Rendelenmiş soğanı ekleyip yoğurmaya devam et.",
+        "Nar ekşisi ve yeşillikle tatlandır.",
+        "Şekil verip marul ve limonla servis et."
+      ]
+    },
+    {
+      "id": "sahanda-yumurta",
+      "name": {
+        "tr": "Sahanda Yumurta",
+        "en": "Fried Eggs",
+        "de": "Spiegeleier",
+        "fr": "Œufs au plat",
+        "es": "Huevos fritos",
+        "it": "Uova all’occhio di bue"
+      },
+      "summary": {
+        "tr": "Tereyağında göz yumurta, en hızlı kahvaltı.",
+        "en": "Eggs fried in butter, the quickest breakfast.",
+        "de": "Spiegeleier in Butter, das schnellste Frühstück.",
+        "fr": "Œufs au beurre, le petit-déjeuner le plus rapide.",
+        "es": "Huevos en mantequilla, el desayuno más rápido.",
+        "it": "Uova al burro, la colazione più veloce."
+      },
+      "meals": [
+        "breakfast"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "budget",
+        "kids"
+      ],
+      "minutes": 5,
+      "difficulty": 1,
+      "kcal": 200,
+      "place": "kahvaltı salonu",
+      "ingredients": [
+        "2 yumurta",
+        "1 tatlı kaşığı tereyağı",
+        "Tuz, karabiber"
+      ],
+      "steps": [
+        "Tereyağını sahanda erit.",
+        "Yumurtaları kır, akı pişene kadar kısık ateşte beklet.",
+        "Tuz ve karabiberle servis et."
+      ]
+    },
+    {
+      "id": "patates-kizartmasi",
+      "name": {
+        "tr": "Fırında Baharatlı Patates",
+        "en": "Spiced Oven Potatoes",
+        "de": "Gewürzte Ofenkartoffeln",
+        "fr": "Pommes de terre épicées au four",
+        "es": "Patatas especiadas al horno",
+        "it": "Patate speziate al forno"
+      },
+      "summary": {
+        "tr": "Kızartma yerine fırında çıtır patates.",
+        "en": "Crispy oven potatoes instead of frying.",
+        "de": "Knusprige Ofenkartoffeln statt Frittieren.",
+        "fr": "Pommes de terre croustillantes au four plutôt que frites.",
+        "es": "Patatas crujientes al horno en vez de fritas.",
+        "it": "Patate croccanti al forno invece che fritte."
+      },
+      "meals": [
+        "lunch",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "kids"
+      ],
+      "minutes": 40,
+      "difficulty": 1,
+      "kcal": 280,
+      "place": "restoran",
+      "ingredients": [
+        "4 patates",
+        "2 yemek kaşığı zeytinyağı",
+        "Kırmızı toz biber, kekik, tuz"
+      ],
+      "steps": [
+        "Patatesleri elma dilim doğra.",
+        "Yağ ve baharatla harmanla.",
+        "220 °C fırında 30 dakika, arada çevirerek pişir."
+      ]
+    },
+    {
+      "id": "ispanak-yemegi",
+      "name": {
+        "tr": "Yoğurtlu Ispanak",
+        "en": "Spinach with Yogurt",
+        "de": "Spinat mit Joghurt",
+        "fr": "Épinards au yaourt",
+        "es": "Espinacas con yogur",
+        "it": "Spinaci con yogurt"
+      },
+      "summary": {
+        "tr": "Pirinçli ıspanak yemeği, yoğurtla.",
+        "en": "Spinach with rice, served with yogurt.",
+        "de": "Spinat mit Reis, mit Joghurt serviert.",
+        "fr": "Épinards au riz, servis avec du yaourt.",
+        "es": "Espinacas con arroz y yogur.",
+        "it": "Spinaci con riso, serviti con yogurt."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "budget"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 200,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "1 bağ ıspanak",
+        "1 soğan",
+        "2 yemek kaşığı pirinç",
+        "1 yemek kaşığı salça",
+        "Yoğurt"
+      ],
+      "steps": [
+        "Soğanı kavur, salçayı ekle.",
+        "Doğranmış ıspanak ve pirinci ekle, az suyla pişir.",
+        "Sarımsaklı yoğurtla servis et."
+      ]
+    },
+    {
+      "id": "kabak-mucver",
+      "name": {
+        "tr": "Kabak Mücver",
+        "en": "Courgette Fritters",
+        "de": "Zucchinipuffer",
+        "fr": "Galettes de courgettes",
+        "es": "Buñuelos de calabacín",
+        "it": "Frittelle di zucchine"
+      },
+      "summary": {
+        "tr": "Dereotlu, peynirli kabak köftesi.",
+        "en": "Courgette patties with dill and cheese.",
+        "de": "Zucchinibällchen mit Dill und Käse.",
+        "fr": "Galettes de courgettes à l’aneth et au fromage.",
+        "es": "Tortitas de calabacín con eneldo y queso.",
+        "it": "Frittelle di zucchine con aneto e formaggio."
+      },
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 260,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "3 kabak",
+        "2 yumurta",
+        "100 g beyaz peynir",
+        "4 yemek kaşığı un",
+        "Dereotu, yeşil soğan"
+      ],
+      "steps": [
+        "Kabağı rendele, suyunu sık.",
+        "Tüm malzemeyi karıştır.",
+        "Kaşıkla tavaya döküp iki yüzünü kızart ya da fırında pişir."
+      ]
+    },
+    {
+      "id": "tavuk-sis",
+      "name": {
+        "tr": "Tavuk Şiş",
+        "en": "Chicken Skewers",
+        "de": "Hähnchenspieße",
+        "fr": "Brochettes de poulet",
+        "es": "Brochetas de pollo",
+        "it": "Spiedini di pollo"
+      },
+      "summary": {
+        "tr": "Yoğurtlu marine tavuk şiş.",
+        "en": "Chicken skewers marinated in yogurt.",
+        "de": "In Joghurt marinierte Hähnchenspieße.",
+        "fr": "Brochettes de poulet marinées au yaourt.",
+        "es": "Brochetas de pollo marinadas en yogur.",
+        "it": "Spiedini di pollo marinati nello yogurt."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "light"
+      ],
+      "minutes": 40,
+      "difficulty": 1,
+      "kcal": 350,
+      "place": "kebap",
+      "ingredients": [
+        "500 g tavuk göğsü",
+        "3 yemek kaşığı yoğurt",
+        "1 yemek kaşığı salça",
+        "Zeytinyağı, kekik, pul biber"
+      ],
+      "steps": [
+        "Tavuğu kuşbaşı doğrayıp marine et, 30 dakika beklet.",
+        "Şişlere diz.",
+        "Izgarada ya da fırında çevirerek pişir."
+      ]
+    },
+    {
+      "id": "et-sote",
+      "name": {
+        "tr": "Et Sote",
+        "en": "Beef Sauté",
+        "de": "Rindfleischpfanne",
+        "fr": "Bœuf sauté",
+        "es": "Salteado de ternera",
+        "it": "Manzo saltato"
+      },
+      "summary": {
+        "tr": "Biberli, domatesli tavada et.",
+        "en": "Pan-fried beef with peppers and tomato.",
+        "de": "Rindfleisch aus der Pfanne mit Paprika und Tomate.",
+        "fr": "Bœuf à la poêle aux poivrons et tomate.",
+        "es": "Ternera a la sartén con pimiento y tomate.",
+        "it": "Manzo in padella con peperoni e pomodoro."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [],
+      "minutes": 45,
+      "difficulty": 2,
+      "kcal": 450,
+      "place": "esnaf lokantası",
+      "ingredients": [
+        "400 g dana kuşbaşı",
+        "1 soğan",
+        "2 biber",
+        "1 domates",
+        "Kekik, tuz"
+      ],
+      "steps": [
+        "Eti yüksek ateşte suyunu salıp çekene dek pişir.",
+        "Soğan ve biberi ekle.",
+        "Domatesi ekleyip birkaç dakika pişir."
+      ]
+    },
+    {
+      "id": "kisir",
+      "name": {
+        "tr": "Kısır",
+        "en": "Kısır (Bulgur Salad)",
+        "de": "Kısır (Bulgursalat)",
+        "fr": "Kısır (salade de boulgour)",
+        "es": "Kısır (ensalada de bulgur)",
+        "it": "Kısır (insalata di bulgur)"
+      },
+      "summary": {
+        "tr": "Salçalı, nar ekşili bulgur salatası.",
+        "en": "Bulgur salad with pepper paste and pomegranate molasses.",
+        "de": "Bulgursalat mit Paprikamark und Granatapfelsirup.",
+        "fr": "Salade de boulgour, pâte de piment et mélasse de grenade.",
+        "es": "Ensalada de bulgur con pasta de pimiento y melaza de granada.",
+        "it": "Insalata di bulgur con pasta di peperoni e melassa di melograno."
+      },
+      "meals": [
+        "lunch",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "minutes": 25,
+      "difficulty": 1,
+      "kcal": 280,
+      "place": "meze",
+      "ingredients": [
+        "1 su bardağı ince bulgur",
+        "1 yemek kaşığı salça",
+        "Yeşil soğan, maydanoz, nane",
+        "Nar ekşisi, limon, zeytinyağı"
+      ],
+      "steps": [
+        "Bulguru sıcak suyla ıslatıp demlendir.",
+        "Salça ve baharatla yoğur.",
+        "Doğranmış yeşillik, nar ekşisi ve zeytinyağını ekle."
+      ]
+    },
+    {
+      "id": "biber-dolmasi",
+      "name": {
+        "tr": "Zeytinyağlı Biber Dolması",
+        "en": "Stuffed Peppers in Olive Oil",
+        "de": "Gefüllte Paprika in Olivenöl",
+        "fr": "Poivrons farcis à l’huile d’olive",
+        "es": "Pimientos rellenos en aceite",
+        "it": "Peperoni ripieni all’olio"
+      },
+      "summary": {
+        "tr": "Pirinçli, kuş üzümlü dolma.",
+        "en": "Stuffed with rice and currants.",
+        "de": "Mit Reis und Korinthen gefüllt.",
+        "fr": "Farcis de riz et de raisins de Corinthe.",
+        "es": "Rellenos de arroz y pasas.",
+        "it": "Ripieni di riso e uvetta."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian"
+      ],
+      "minutes": 70,
+      "difficulty": 2,
+      "kcal": 280,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "8 dolmalık biber",
+        "1 su bardağı pirinç",
+        "2 soğan",
+        "Kuş üzümü, dolmalık fıstık",
+        "Nane, tarçın, zeytinyağı"
+      ],
+      "steps": [
+        "Soğanı zeytinyağında kavur, fıstık ve pirinci ekle.",
+        "Baharatları ve az su ekleyip iç harcı yarı pişir.",
+        "Biberleri doldur, tencereye diz, sıcak su ekle.",
+        "Kısık ateşte 40 dakika pişir."
+      ]
+    },
+    {
+      "id": "firin-tavuk",
+      "name": {
+        "tr": "Fırında Patatesli Tavuk",
+        "en": "Roast Chicken with Potatoes",
+        "de": "Ofenhähnchen mit Kartoffeln",
+        "fr": "Poulet rôti aux pommes de terre",
+        "es": "Pollo al horno con patatas",
+        "it": "Pollo al forno con patate"
+      },
+      "summary": {
+        "tr": "Tek tepside kolay akşam yemeği.",
+        "en": "An easy one-tray dinner.",
+        "de": "Einfaches Abendessen vom Blech.",
+        "fr": "Un dîner facile sur une seule plaque.",
+        "es": "Una cena fácil en una bandeja.",
+        "it": "Una cena facile in una sola teglia."
+      },
+      "meals": [
+        "dinner"
+      ],
+      "tags": [
+        "kids"
+      ],
+      "minutes": 60,
+      "difficulty": 1,
+      "kcal": 520,
+      "place": "tavuk",
+      "ingredients": [
+        "4 tavuk but",
+        "4 patates",
+        "1 soğan",
+        "Salça, zeytinyağı, kekik"
+      ],
+      "steps": [
+        "Patates ve soğanı tepsiye diz.",
+        "Tavukları salçalı sosla ov, üstüne koy.",
+        "200 °C fırında 50 dakika pişir."
+      ]
+    },
+    {
+      "id": "balik-bugulama",
+      "name": {
+        "tr": "Balık Buğulama",
+        "en": "Steamed Fish with Vegetables",
+        "de": "Gedünsteter Fisch mit Gemüse",
+        "fr": "Poisson à l’étouffée aux légumes",
+        "es": "Pescado al vapor con verduras",
+        "it": "Pesce stufato con verdure"
+      },
+      "summary": {
+        "tr": "Sebzeli, hafif buğulama.",
+        "en": "Light, gently steamed with vegetables.",
+        "de": "Leicht und schonend mit Gemüse gegart.",
+        "fr": "Léger, cuit à l’étouffée avec des légumes.",
+        "es": "Ligero, cocinado al vapor con verduras.",
+        "it": "Leggero, stufato con verdure."
+      },
+      "meals": [
+        "dinner"
+      ],
+      "tags": [
+        "light"
+      ],
+      "minutes": 35,
+      "difficulty": 1,
+      "kcal": 300,
+      "place": "balık",
+      "ingredients": [
+        "2 levrek fileto",
+        "1 domates",
+        "1 biber",
+        "1 soğan",
+        "Limon, zeytinyağı"
+      ],
+      "steps": [
+        "Sebzeleri tavaya diz, balığı üstüne koy.",
+        "Zeytinyağı ve limon gezdir, az su ekle.",
+        "Kapağı kapalı kısık ateşte 20 dakika pişir."
+      ]
+    },
+    {
+      "id": "tarhana",
+      "name": {
+        "tr": "Tarhana Çorbası",
+        "en": "Tarhana Soup",
+        "de": "Tarhana-Suppe",
+        "fr": "Soupe tarhana",
+        "es": "Sopa tarhana",
+        "it": "Zuppa tarhana"
+      },
+      "summary": {
+        "tr": "Ekşimsi, sıcacık kış çorbası.",
+        "en": "Tangy, warming winter soup.",
+        "de": "Säuerliche, wärmende Wintersuppe.",
+        "fr": "Soupe d’hiver acidulée et réconfortante.",
+        "es": "Sopa de invierno ácida y reconfortante.",
+        "it": "Zuppa invernale acidula e calda."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "soup"
+      ],
+      "minutes": 20,
+      "difficulty": 1,
+      "kcal": 180,
+      "place": "çorba",
+      "ingredients": [
+        "4 yemek kaşığı tarhana",
+        "1 yemek kaşığı salça",
+        "1 yemek kaşığı tereyağı",
+        "5 su bardağı su"
+      ],
+      "steps": [
+        "Tarhanayı yarım su bardağı suyla ıslat.",
+        "Salçayı tereyağında kavur, suyu ekle.",
+        "Tarhanayı ekleyip karıştırarak 10 dakika pişir."
+      ]
+    },
+    {
+      "id": "enginar",
+      "name": {
+        "tr": "Zeytinyağlı Enginar",
+        "en": "Artichokes in Olive Oil",
+        "de": "Artischocken in Olivenöl",
+        "fr": "Artichauts à l’huile d’olive",
+        "es": "Alcachofas en aceite",
+        "it": "Carciofi all’olio"
+      },
+      "summary": {
+        "tr": "Bezelyeli, havuçlu hafif yemek.",
+        "en": "Light dish with peas and carrots.",
+        "de": "Leichtes Gericht mit Erbsen und Karotten.",
+        "fr": "Plat léger aux petits pois et carottes.",
+        "es": "Plato ligero con guisantes y zanahoria.",
+        "it": "Piatto leggero con piselli e carote."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "light"
+      ],
+      "minutes": 45,
+      "difficulty": 2,
+      "kcal": 190,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "4 enginar",
+        "1 havuç",
+        "1/2 su bardağı bezelye",
+        "1 soğan",
+        "Zeytinyağı, limon, dereotu"
+      ],
+      "steps": [
+        "Sebzeleri zeytinyağında hafifçe çevir.",
+        "Enginarları diz, sebzeleri içine koy.",
+        "Limonlu su ekleyip kısık ateşte pişir.",
+        "Dereotuyla soğuk servis et."
+      ]
+    },
+    {
+      "id": "saksuka",
+      "name": {
+        "tr": "Şakşuka",
+        "en": "Şakşuka (Fried Veg in Tomato)",
+        "de": "Şakşuka (Gemüse in Tomatensoße)",
+        "fr": "Şakşuka (légumes à la tomate)",
+        "es": "Şakşuka (verduras con tomate)",
+        "it": "Şakşuka (verdure al pomodoro)"
+      },
+      "summary": {
+        "tr": "Kızarmış sebze, sarımsaklı domates sos.",
+        "en": "Fried vegetables in garlicky tomato sauce.",
+        "de": "Gebratenes Gemüse in Knoblauch-Tomatensoße.",
+        "fr": "Légumes frits en sauce tomate à l’ail.",
+        "es": "Verduras fritas en salsa de tomate con ajo.",
+        "it": "Verdure fritte in salsa di pomodoro all’aglio."
+      },
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian"
+      ],
+      "minutes": 40,
+      "difficulty": 1,
+      "kcal": 300,
+      "place": "meze",
+      "ingredients": [
+        "2 patlıcan",
+        "2 kabak",
+        "2 biber",
+        "2 domates",
+        "2 diş sarımsak"
+      ],
+      "steps": [
+        "Sebzeleri küp doğrayıp kızart ya da fırınla.",
+        "Domates ve sarımsakla sos yap.",
+        "Sebzelerin üstüne dök."
+      ]
+    },
+    {
+      "id": "tantuni",
+      "name": {
+        "tr": "Tantuni",
+        "en": "Tantuni",
+        "de": "Tantuni",
+        "fr": "Tantuni",
+        "es": "Tantuni",
+        "it": "Tantuni"
+      },
+      "summary": {
+        "tr": "Dışarıda Mersin usulü tantuni.",
+        "en": "Mersin-style beef wrap, best eaten out.",
+        "de": "Rindfleisch-Wrap nach Mersin-Art.",
+        "fr": "Wrap de bœuf à la façon de Mersin.",
+        "es": "Wrap de ternera al estilo de Mersin.",
+        "it": "Wrap di manzo alla maniera di Mersin."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "quick"
+      ],
+      "minutes": 20,
+      "difficulty": 1,
+      "kcal": 520,
+      "place": "tantuni",
+      "ingredients": [
+        "300 g dana eti (çok ince doğranmış)",
+        "Lavaş",
+        "Domates, maydanoz, soğan",
+        "Pul biber, kimyon"
+      ],
+      "steps": [
+        "Eti az suda haşla, ardından sacda yağla çevir.",
+        "Baharatla tatlandır.",
+        "Lavaşa domates, soğan ve maydanozla sar."
+      ]
+    },
+    {
+      "id": "lahana-sarma",
+      "name": {
+        "tr": "Etli Lahana Sarması",
+        "en": "Stuffed Cabbage Rolls",
+        "de": "Kohlrouladen",
+        "fr": "Choux farcis",
+        "es": "Rollitos de col rellenos",
+        "it": "Involtini di cavolo"
+      },
+      "summary": {
+        "tr": "Kışın vazgeçilmez sarması.",
+        "en": "The winter favourite wraps.",
+        "de": "Der Winterklassiker.",
+        "fr": "Le grand classique de l’hiver.",
+        "es": "El clásico imprescindible del invierno.",
+        "it": "L’immancabile classico invernale."
+      },
+      "meals": [
+        "dinner"
+      ],
+      "tags": [],
+      "minutes": 90,
+      "difficulty": 3,
+      "kcal": 420,
+      "place": "ev yemekleri",
+      "ingredients": [
+        "1 lahana",
+        "250 g kıyma",
+        "1/2 su bardağı pirinç",
+        "1 soğan",
+        "Salça, nane, pul biber"
+      ],
+      "steps": [
+        "Lahana yapraklarını haşla.",
+        "Kıyma, pirinç, soğan ve baharatla iç hazırla.",
+        "Yapraklara sararak tencereye diz.",
+        "Salçalı suyla kısık ateşte pişir."
+      ]
+    },
+    {
+      "id": "tiramisu",
+      "name": {
+        "tr": "Kolay Tiramisu",
+        "en": "Easy Tiramisu",
+        "de": "Einfaches Tiramisu",
+        "fr": "Tiramisu facile",
+        "es": "Tiramisú fácil",
+        "it": "Tiramisù facile"
+      },
+      "summary": {
+        "tr": "Kahveli bisküvi ve kremayla.",
+        "en": "With coffee-soaked biscuits and cream.",
+        "de": "Mit Kaffee-Biskuits und Creme.",
+        "fr": "Biscuits au café et crème.",
+        "es": "Con bizcochos al café y crema.",
+        "it": "Con biscotti al caffè e crema."
+      },
+      "meals": [
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "sweet"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 380,
+      "place": "pastane",
+      "ingredients": [
+        "1 paket kedi dili bisküvi",
+        "1 fincan koyu kahve",
+        "250 g mascarpone ya da labne",
+        "1 kutu krema",
+        "Kakao"
+      ],
+      "steps": [
+        "Krema ve peyniri çırp.",
+        "Bisküvileri kahveye batırıp kaba diz.",
+        "Kremayla kat kat diz.",
+        "Üstüne kakao serpip en az 4 saat dinlendir."
+      ]
+    },
+    {
+      "id": "brownie",
+      "name": {
+        "tr": "Brownie",
+        "en": "Brownie",
+        "de": "Brownie",
+        "fr": "Brownie",
+        "es": "Brownie",
+        "it": "Brownie"
+      },
+      "summary": {
+        "tr": "Yoğun çikolatalı ıslak kek.",
+        "en": "Rich, fudgy chocolate cake.",
+        "de": "Saftiger, schokoladiger Kuchen.",
+        "fr": "Gâteau fondant au chocolat.",
+        "es": "Bizcocho húmedo de chocolate.",
+        "it": "Torta al cioccolato morbida."
+      },
+      "meals": [
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "kids",
+        "sweet"
+      ],
+      "minutes": 40,
+      "difficulty": 1,
+      "kcal": 400,
+      "place": "pastane",
+      "ingredients": [
+        "150 g bitter çikolata",
+        "120 g tereyağı",
+        "1 su bardağı şeker",
+        "3 yumurta",
+        "3/4 su bardağı un",
+        "2 yemek kaşığı kakao"
+      ],
+      "steps": [
+        "Çikolata ve tereyağını benmari usulü erit.",
+        "Şeker ve yumurtaları ekle.",
+        "Un ve kakaoyu ekleyip karıştır.",
+        "175 °C fırında 25 dakika pişir."
+      ]
+    },
+    {
+      "id": "sigara-boregi",
+      "name": {
+        "tr": "Sigara Böreği",
+        "en": "Cheese Cigar Börek",
+        "de": "Börek-Röllchen mit Käse",
+        "fr": "Cigares au fromage",
+        "es": "Cigarillos de queso",
+        "it": "Sigari di börek al formaggio"
+      },
+      "summary": {
+        "tr": "Peynirli, çıtır rulo börek.",
+        "en": "Crispy cheese-filled pastry rolls.",
+        "de": "Knusprige Teigröllchen mit Käse.",
+        "fr": "Rouleaux croustillants au fromage.",
+        "es": "Rollitos crujientes de queso.",
+        "it": "Rotolini croccanti al formaggio."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "kids",
+        "pastry"
+      ],
+      "minutes": 30,
+      "difficulty": 1,
+      "kcal": 300,
+      "place": "börekçi",
+      "ingredients": [
+        "3 yaprak yufka",
+        "200 g beyaz peynir",
+        "Maydanoz",
+        "Kızartma yağı"
+      ],
+      "steps": [
+        "Yufkaları üçgen dilimlere kes.",
+        "Geniş kenara peynirli harç koyup sigara gibi sar, ucunu suyla yapıştır.",
+        "Kızgın yağda kızart ya da yağlayıp fırında pişir."
+      ]
+    },
+    {
+      "id": "simit-evde",
+      "name": {
+        "tr": "Ev Simidi",
+        "en": "Homemade Simit",
+        "de": "Hausgemachter Simit",
+        "fr": "Simit maison",
+        "es": "Simit casero",
+        "it": "Simit fatto in casa"
+      },
+      "summary": {
+        "tr": "Pekmezli, susamlı ev simidi.",
+        "en": "Sesame bread rings dipped in molasses.",
+        "de": "Sesamringe in Traubensirup getaucht.",
+        "fr": "Anneaux de pain au sésame et mélasse.",
+        "es": "Roscas de sésamo con melaza.",
+        "it": "Ciambelle al sesamo con melassa."
+      },
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "pastry"
+      ],
+      "minutes": 90,
+      "difficulty": 3,
+      "kcal": 300,
+      "place": "fırın",
+      "ingredients": [
+        "3 su bardağı un",
+        "1 paket maya",
+        "1 su bardağı ılık su",
+        "Pekmez",
+        "Susam"
+      ],
+      "steps": [
+        "Hamuru yoğurup 30 dakika dinlendir.",
+        "Bezeleri uzun açıp burarak halka yap.",
+        "Pekmezli suya batırıp susama bula.",
+        "220 °C fırında 15 dakika pişir."
+      ]
+    },
+    {
+      "id": "granola-bar",
+      "name": {
+        "tr": "Yulaf Bar",
+        "en": "Oat Bars",
+        "de": "Haferriegel",
+        "fr": "Barres d’avoine",
+        "es": "Barritas de avena",
+        "it": "Barrette di avena"
+      },
+      "summary": {
+        "tr": "Fırında bal ve kuru meyveli bar.",
+        "en": "Baked bars with honey and dried fruit.",
+        "de": "Gebackene Riegel mit Honig und Trockenobst.",
+        "fr": "Barres au four au miel et fruits secs.",
+        "es": "Barritas al horno con miel y fruta seca.",
+        "it": "Barrette al forno con miele e frutta secca."
+      },
+      "meals": [
+        "snack"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "sweet"
+      ],
+      "minutes": 35,
+      "difficulty": 1,
+      "kcal": 180,
+      "place": "kafe",
+      "ingredients": [
+        "2 su bardağı yulaf",
+        "1/3 su bardağı bal",
+        "1 muz",
+        "Kuru üzüm, ceviz"
+      ],
+      "steps": [
+        "Tüm malzemeyi karıştır.",
+        "Tepsiye bastırarak yay.",
+        "175 °C fırında 20 dakika pişir, soğuyunca dilimle."
+      ]
+    },
+    {
+      "id": "tavuklu-pilav",
+      "name": {
+        "tr": "Tavuklu Pilav",
+        "en": "Chicken Rice",
+        "de": "Reis mit Hähnchen",
+        "fr": "Riz au poulet",
+        "es": "Arroz con pollo",
+        "it": "Riso con pollo"
+      },
+      "summary": {
+        "tr": "Didiklenmiş tavukla tereyağlı pilav.",
+        "en": "Buttered rice with shredded chicken.",
+        "de": "Butterreis mit gezupftem Hähnchen.",
+        "fr": "Riz au beurre et poulet effiloché.",
+        "es": "Arroz con mantequilla y pollo desmenuzado.",
+        "it": "Riso al burro con pollo sfilacciato."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "kids"
+      ],
+      "minutes": 45,
+      "difficulty": 1,
+      "kcal": 480,
+      "place": "pilavcı",
+      "ingredients": [
+        "1 tavuk göğsü",
+        "1,5 su bardağı pirinç",
+        "Tavuk suyu",
+        "Tereyağı"
+      ],
+      "steps": [
+        "Tavuğu haşla, didikle.",
+        "Pirinci tereyağında kavur, tavuk suyuyla pişir.",
+        "Tavuğu üstüne koyarak servis et."
+      ]
+    },
+    {
+      "id": "misir-corbasi",
+      "name": {
+        "tr": "Mısır Çorbası",
+        "en": "Sweetcorn Soup",
+        "de": "Maissuppe",
+        "fr": "Soupe de maïs",
+        "es": "Sopa de maíz",
+        "it": "Zuppa di mais"
+      },
+      "summary": {
+        "tr": "Kremamsı, tatlı mısırlı çorba.",
+        "en": "Creamy, sweet corn soup.",
+        "de": "Cremige, süße Maissuppe.",
+        "fr": "Soupe de maïs douce et crémeuse.",
+        "es": "Sopa cremosa de maíz dulce.",
+        "it": "Zuppa cremosa di mais dolce."
+      },
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "vegetarian",
+        "kids",
+        "soup"
+      ],
+      "minutes": 25,
+      "difficulty": 1,
+      "kcal": 210,
+      "place": "çorba",
+      "ingredients": [
+        "1 kutu mısır",
+        "1 soğan",
+        "2 yemek kaşığı un",
+        "1 su bardağı süt",
+        "Tereyağı"
+      ],
+      "steps": [
+        "Soğanı tereyağında kavur, unu ekle.",
+        "Mısır ve 4 su bardağı su ekleyip pişir.",
+        "Sütü ekle, isteğe göre blenderdan geçir."
+      ]
+    }
+  ],
+  "packVersion": 202612131228,
+  "generatedAt": "2026-12-13T12:28:31Z"
 }
