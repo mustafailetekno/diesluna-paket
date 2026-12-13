@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "1.4",
+  "religiousHolidays": [
+    {
+      "kind": "ramadan",
+      "eve": "2026-03-19",
+      "days": 3,
+      "source": "https://vakithesaplama.diyanet.gov.tr/dinigunler.php?yil=2026"
+    },
+    {
+      "kind": "sacrifice",
+      "eve": "2026-05-26",
+      "days": 4,
+      "source": "https://vakithesaplama.diyanet.gov.tr/dinigunler.php?yil=2026"
+    },
+    {
+      "kind": "ramadan",
+      "eve": "2027-03-08",
+      "days": 3,
+      "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"
+    },
+    {
+      "kind": "sacrifice",
+      "eve": "2027-05-15",
+      "days": 4,
+      "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"
+    },
+    {
+      "kind": "ramadan",
+      "eve": "2028-02-25",
+      "days": 3,
+      "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=185"
+    },
+    {
+      "kind": "sacrifice",
+      "eve": "2028-05-04",
+      "days": 4,
+      "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=185"
+    },
+    {
+      "kind": "ramadan",
+      "eve": "2029-02-13",
+      "days": 3,
+      "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=186"
+    },
+    {
+      "kind": "sacrifice",
+      "eve": "2029-04-23",
+      "days": 4,
+      "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=186"
+    },
+    {
+      "kind": "ramadan",
+      "eve": "2030-02-03",
+      "days": 3,
+      "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=187"
+    },
+    {
+      "kind": "sacrifice",
+      "eve": "2030-04-12",
+      "days": 4,
+      "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=187"
+    }
+  ],
+  "disabled": [
+    "tv.nowTV",
+    "fixture.formula1"
+  ],
+  "packVersion": 202612130929,
+  "generatedAt": "2026-12-13T09:29:29Z"
+}
